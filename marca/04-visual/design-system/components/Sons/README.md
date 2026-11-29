@@ -22,7 +22,7 @@ Cores por contexto: em posts e materiais valem as cores da tabela. Na plataforma
 4. Zona zero: preço, prazo, erro, cobrança e justificativa estratégica ficam com tom caloroso e direto, sem selo e sem piada.
 5. Em comunicação, o som acompanha uma ação concreta do Hattie e entra como carimbo ao lado do headline.
 6. `toc toc` (porta) e `psiu` (olho em estrela) têm formas desenhadas pelo Raphael; os selos seguem a mesma regra dos demais.
-7. A marca fica sem áudio por enquanto: os sons existem como selos e formas visuais.
+7. A marca fica sem áudio por enquanto: os sons existem como selos e formas visuais. Exceção: o vídeo de apresentação da marca tem trilha e efeitos (29/11/2026).
 
 ## Forma de cada som
 Cada som tem uma forma que aparece junto do selo (`9-grafismos-e-icones.md`): plimm com o ✱, hmm… com a bola de cristal, tcharam com a estrela de 8 pontas, cling com o brilho de 4 pontas, zuum com o raio, puff com a nuvenzinha, toc toc com a porta e psiu com o olho em estrela.

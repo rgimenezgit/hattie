@@ -67,7 +67,7 @@ Neutros: `#F5F5F5`, `#D3D3D3`, `#333333`, `#101010`. Sem laranja. O lima é o ac
 Clash Display (headlines, minúsculas, 500) e Poppins (subtítulo 500, corpo 400, CTA 600). Sons em Clash 600. Escala Perfect Fourth: 12, 16, 21, 28, 38, 50, 67, 90, 120. Detalhes: `2-tipografia.md`.
 
 ### Botão plimm e formas dos sons
-Um plimm por tela, só para criar. Formas: plimm ✱, hmm… bola de cristal, tcharam estrela de 8 pontas, cling brilho de 4 pontas, puff nuvenzinha, toc toc porta, psiu olho em estrela, zuum raio (proposta). Sem áudio por enquanto. Detalhes: `3-sons-e-botao-plimm.md`.
+Um plimm por tela, só para criar. Formas: plimm ✱, hmm… bola de cristal, tcharam estrela de 8 pontas, cling brilho de 4 pontas, puff nuvenzinha, toc toc porta, psiu olho em estrela, zuum raio (proposta). Sem áudio por enquanto, com exceção do vídeo de apresentação da marca. Detalhes: `3-sons-e-botao-plimm.md`.
 
 ### Personagem
 Avatar, feliz, bravo e entediado em `assets/personagem/`. Character sheet depois. Detalhes: `4-personagem.md`.
