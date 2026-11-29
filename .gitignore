@@ -7,3 +7,6 @@ build/
 *.log
 .idea/
 .vscode/
+
+# Vídeos renderizados da apresentação de marca (o código em video/ gera de novo)
+marca/apresentaçao e video de marca/*.mp4

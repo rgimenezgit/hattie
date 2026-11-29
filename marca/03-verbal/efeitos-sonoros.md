@@ -24,4 +24,4 @@ Novos efeitos podem ser criados seguindo as mesmas regras.
 
 ## Forma visual de cada som
 
-Os oito sons do repertório visual (plimm, hmm…, tcharam, cling, zuum, puff, toc toc e psiu) têm uma forma cada, definida em `marca/04-visual/design-system/9-grafismos-e-icones.md`. Sem áudio por enquanto: os sons existem como selos e formas visuais.
+Os oito sons do repertório visual (plimm, hmm…, tcharam, cling, zuum, puff, toc toc e psiu) têm uma forma cada, definida em `marca/04-visual/design-system/9-grafismos-e-icones.md`. Sem áudio por enquanto na plataforma e nas peças: os sons existem como selos e formas visuais. Exceção: os vídeos de apresentação e de demonstração têm som (decisões de 29/11/2026, código em `video/`).

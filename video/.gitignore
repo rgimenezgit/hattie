@@ -1,0 +1,16 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Mídia pesada que o código gera de novo (fica só no computador):
+# vídeos renderizados, capturas de tela da demonstração e prévias.
+demo/*.mp4
+demo/partes/
+demo/lipsync/
+public/demo/cap1/
+public/demo/cap2/
+public/demo/cap3/

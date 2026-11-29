@@ -2,6 +2,20 @@
 
 Apenas decisões fechadas. Mais recente primeiro. Versão consolidada em `../diretrizes-finais.md`. Para registrar uma nova, use a skill `hattie-registrar-decisao`.
 
+## 29/11/2026 · Vídeo de demonstração com o Hattie
+- **A demonstração do produto é um vídeo em peças independentes** (abertura, criar a marca, aprovar e chamar um parceiro, dia a dia, pontes e encerramento), em 16:9, com a Bia e a Raiz Natural como exemplo.
+- **O Hattie narra tudo e aparece na câmera só na abertura e nas pontes.** A Bia age pelo cursor.
+- **Voz do Hattie nos vídeos:** ElevenLabs v4 no fal.ai, voz `NOpBlnGInO9m6vDvFkFC`.
+- **Hattie em vídeo segue a ficha fotográfica** (`video/demo/referencias/character-sheet.webp`): mago realista, óculos redondos claros, chapéu violeta, terno violeta e tênis amarelo. O lip sync usa o `bytedance/omnihuman/v2`.
+- **O som vale para os vídeos de apresentação e de demonstração.** Plataforma e demais peças seguem sem áudio.
+- **A demonstração tem linguagem de motion**: janela do navegador em 3D sobre o lilás, câmera suave com zoom nos cliques, elementos que entram um a um e transições na cor do botão. Versão final aprovada em `video/demo/hattie-demo-completo.mp4`, com as peças em `video/demo/partes/`.
+
+## 29/11/2026 · Vídeo de apresentação da marca com som
+- **O vídeo de apresentação da marca tem trilha instrumental e efeitos sonoros**, para dar ritmo e reforçar os momentos de revelação (o tcharam no logo e o plimm no botão).
+- **Os áudios são gerados por IA no fal.ai**: efeitos no ElevenLabs Sound Effects V3 e trilhas no ElevenLabs Music v2.5.
+- **A exceção vale só para este vídeo.** Plataforma e demais peças seguem sem áudio até uma nova decisão. Uma versão do vídeo sem som fica guardada.
+- A trilha escolhida é a 1, de groove nu-disco leve, que entra com força junto da revelação do logo.
+
 ## 24/11/2026 · Estratégia antes do visual nas primeiras escolhas (branch `marketing`)
 - Depois da conversa, as escolhas passam a ter seis passos: diferenciais, personalidade, nome, cores, tipografia e logo.
 - Diferenciais (de 3 a 4) e personalidade (de 3 a 5 palavras, entre dez) vêm com as sugestões do Hattie marcadas como sugestão e nada pré-marcado. Os dois têm campo livre para a pessoa escrever o que faltou.

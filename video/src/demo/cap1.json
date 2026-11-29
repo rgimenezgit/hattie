@@ -1,0 +1,5214 @@
+{
+ "largura": 1440,
+ "altura": 810,
+ "escala": 2.5,
+ "telas": {
+  "conta": {
+   "alvos": {
+    "nome": {
+     "x": 196.203125,
+     "y": 349.46875,
+     "w": 384,
+     "h": 44,
+     "r": 12
+    },
+    "email": {
+     "x": 196.203125,
+     "y": 429.65625,
+     "w": 384,
+     "h": 44,
+     "r": 12
+    },
+    "senha": {
+     "x": 196.203125,
+     "y": 509.84375,
+     "w": 384,
+     "h": 44,
+     "r": 12
+    },
+    "criar": {
+     "x": 196.203125,
+     "y": 598.03125,
+     "w": 384,
+     "h": 40,
+     "r": 20
+    }
+   },
+   "camadas": [
+    {
+     "x": 311.8125,
+     "y": 75.390625,
+     "w": 152.765625,
+     "h": 32,
+     "r": 0,
+     "id": "A"
+    },
+    {
+     "x": 196.203125,
+     "y": 127.390625,
+     "w": 384,
+     "h": 89.59375,
+     "r": 0,
+     "id": "criar conta Em poucos minutos a sua marca sai do"
+    },
+    {
+     "x": 196.203125,
+     "y": 232.984375,
+     "w": 384,
+     "h": 40,
+     "r": 20,
+     "id": "Continuar com Google"
+    },
+    {
+     "x": 196.203125,
+     "y": 288.984375,
+     "w": 384,
+     "h": 20.296875,
+     "r": 0,
+     "id": "ou com e-mail"
+    },
+    {
+     "x": 196.203125,
+     "y": 325.28125,
+     "w": 384,
+     "h": 312.75,
+     "r": 0,
+     "id": "Nome E-mail Senha Pelo menos 8 caracteres. Criar"
+    },
+    {
+     "x": 196.203125,
+     "y": 654.03125,
+     "w": 384,
+     "h": 40.59375,
+     "r": 0,
+     "id": "Ao criar a conta, você concorda com os Termos de"
+    },
+    {
+     "x": 196.203125,
+     "y": 710.625,
+     "w": 384,
+     "h": 24,
+     "r": 0,
+     "id": "Já tem conta? Entrar"
+    },
+    {
+     "x": 788.421875,
+     "y": 12,
+     "w": 639.578125,
+     "h": 786,
+     "r": 32,
+     "id": "plimm já tirei muitas marcas do chapéu. bora tir"
+    }
+   ]
+  },
+  "conta-nome-000": {},
+  "conta-nome-001": {},
+  "conta-nome-002": {},
+  "conta-email-000": {},
+  "conta-email-001": {},
+  "conta-email-002": {},
+  "conta-email-003": {},
+  "conta-email-004": {},
+  "conta-email-005": {},
+  "conta-email-006": {},
+  "conta-email-007": {},
+  "conta-email-008": {},
+  "conta-email-009": {},
+  "conta-email-010": {},
+  "conta-email-011": {},
+  "conta-email-012": {},
+  "conta-email-013": {},
+  "conta-email-014": {},
+  "conta-email-015": {},
+  "conta-email-016": {},
+  "conta-email-017": {},
+  "conta-email-018": {},
+  "conta-email-019": {},
+  "conta-email-020": {},
+  "conta-email-021": {},
+  "conta-senha-000": {},
+  "conta-senha-001": {},
+  "conta-senha-002": {},
+  "conta-senha-003": {},
+  "conta-senha-004": {},
+  "conta-senha-005": {},
+  "conta-senha-006": {},
+  "conta-senha-007": {},
+  "conta-senha-008": {},
+  "conta-cheia": {
+   "alvos": {
+    "criar": {
+     "x": 196.203125,
+     "y": 598.03125,
+     "w": 384,
+     "h": 40,
+     "r": 20
+    }
+   }
+  },
+  "comecar": {
+   "alvos": {
+    "campo": {
+     "x": 396,
+     "y": 399.34375,
+     "w": 648,
+     "h": 64,
+     "r": 0
+    },
+    "anexar": {
+     "x": 396,
+     "y": 473.34375,
+     "w": 32,
+     "h": 32,
+     "r": 16
+    },
+    "plimm": {
+     "x": 944.5625,
+     "y": 471.34375,
+     "w": 99.4375,
+     "h": 36,
+     "r": 18
+    },
+    "caixa": {
+     "x": 384,
+     "y": 387.34375,
+     "w": 672,
+     "h": 132,
+     "r": 24
+    }
+   },
+   "camadas": [
+    {
+     "x": 635.0625,
+     "y": 100.59375,
+     "w": 169.859375,
+     "h": 112,
+     "r": 0,
+     "id": "IMG"
+    },
+    {
+     "x": 351.46875,
+     "y": 228.59375,
+     "w": 737.0625,
+     "h": 48,
+     "r": 0,
+     "id": "vamos tirar sua marca do chapéu"
+    },
+    {
+     "x": 351.46875,
+     "y": 284.59375,
+     "w": 737.0625,
+     "h": 24.75,
+     "r": 0,
+     "id": "Oi, Bia! Me conta a sua ideia do seu jeito."
+    },
+    {
+     "x": 384,
+     "y": 333.34375,
+     "w": 672,
+     "h": 232.375,
+     "r": 0,
+     "id": "Criar marca Importar marca Sua ideia de marca pl"
+    },
+    {
+     "x": 420.546875,
+     "y": 589.71875,
+     "w": 598.90625,
+     "h": 32,
+     "r": 0,
+     "id": "Experimente: Cosméticos naturais Confeitaria art"
+    },
+    {
+     "x": 272,
+     "y": 669.71875,
+     "w": 896,
+     "h": 295.96875,
+     "r": 0,
+     "id": "aprenda em um minuto Vídeos curtos sobre como pr"
+    }
+   ]
+  },
+  "briefing-000": {},
+  "briefing-001": {},
+  "briefing-002": {},
+  "briefing-003": {},
+  "briefing-004": {},
+  "briefing-005": {},
+  "briefing-006": {},
+  "briefing-007": {},
+  "briefing-008": {},
+  "briefing-009": {},
+  "briefing-010": {},
+  "briefing-011": {},
+  "briefing-012": {},
+  "briefing-013": {},
+  "briefing-014": {},
+  "briefing-015": {},
+  "briefing-016": {},
+  "briefing-017": {},
+  "briefing-018": {},
+  "briefing-019": {},
+  "briefing-020": {},
+  "briefing-021": {},
+  "briefing-022": {},
+  "briefing-023": {},
+  "briefing-024": {},
+  "briefing-025": {},
+  "briefing-026": {},
+  "briefing-027": {},
+  "briefing-028": {},
+  "briefing-029": {},
+  "briefing-030": {},
+  "briefing-031": {},
+  "briefing-032": {},
+  "briefing-033": {},
+  "briefing-034": {},
+  "briefing-035": {},
+  "briefing-036": {},
+  "briefing-037": {},
+  "briefing-038": {},
+  "briefing-039": {},
+  "briefing-040": {},
+  "briefing-041": {},
+  "briefing-042": {},
+  "briefing-043": {},
+  "briefing-044": {},
+  "briefing-045": {},
+  "briefing-046": {},
+  "briefing-047": {},
+  "briefing-048": {},
+  "briefing-049": {},
+  "briefing-050": {},
+  "briefing-051": {},
+  "briefing-052": {},
+  "briefing-053": {},
+  "briefing-054": {},
+  "briefing-055": {},
+  "briefing-056": {},
+  "briefing-057": {},
+  "briefing-058": {},
+  "briefing-059": {},
+  "briefing-060": {},
+  "briefing-061": {},
+  "briefing-062": {},
+  "briefing-063": {},
+  "briefing-064": {},
+  "briefing-065": {},
+  "briefing-066": {},
+  "briefing-067": {},
+  "briefing-068": {},
+  "briefing-069": {},
+  "briefing-070": {},
+  "briefing-071": {},
+  "briefing-072": {},
+  "briefing-073": {},
+  "briefing-074": {},
+  "briefing-075": {},
+  "briefing-076": {},
+  "briefing-077": {},
+  "briefing-078": {},
+  "briefing-079": {},
+  "briefing-080": {},
+  "briefing-081": {},
+  "briefing-082": {},
+  "briefing-083": {},
+  "briefing-084": {},
+  "briefing-085": {},
+  "briefing-086": {},
+  "briefing-087": {},
+  "briefing-088": {},
+  "briefing-089": {},
+  "briefing-090": {},
+  "briefing-091": {},
+  "briefing-092": {},
+  "briefing-093": {},
+  "briefing-094": {},
+  "briefing-095": {},
+  "briefing-096": {},
+  "briefing-097": {},
+  "briefing-098": {},
+  "briefing-099": {},
+  "briefing-100": {},
+  "briefing-101": {},
+  "briefing-102": {},
+  "briefing-103": {},
+  "briefing-104": {},
+  "briefing-105": {},
+  "briefing-106": {},
+  "briefing-cheio": {
+   "alvos": {
+    "anexar": {
+     "x": 396,
+     "y": 473.34375,
+     "w": 32,
+     "h": 32,
+     "r": 16
+    },
+    "plimm": {
+     "x": 944.5625,
+     "y": 471.34375,
+     "w": 99.4375,
+     "h": 36,
+     "r": 18
+    }
+   }
+  },
+  "anexos": {
+   "alvos": {
+    "anexar": {
+     "x": 396,
+     "y": 509.34375,
+     "w": 32,
+     "h": 32,
+     "r": 16
+    },
+    "plimm": {
+     "x": 944.5625,
+     "y": 507.34375,
+     "w": 99.4375,
+     "h": 36,
+     "r": 18
+    }
+   },
+   "camadas": [
+    {
+     "x": 396,
+     "y": 471.34375,
+     "w": 172.546875,
+     "h": 28,
+     "r": 6,
+     "id": "oleo-de-pequi.jpg"
+    },
+    {
+     "x": 576.546875,
+     "y": 471.34375,
+     "w": 173.109375,
+     "h": 28,
+     "r": 6,
+     "id": "colheita-pequi.jpg"
+    },
+    {
+     "x": 757.65625,
+     "y": 471.34375,
+     "w": 216.609375,
+     "h": 28,
+     "r": 6,
+     "id": "catalogo-raiz-natural.pdf"
+    }
+   ]
+  },
+  "link-000": {},
+  "link-001": {},
+  "link-002": {},
+  "link-003": {},
+  "link-004": {},
+  "link-005": {},
+  "link-006": {},
+  "link-007": {},
+  "link-008": {},
+  "link-009": {},
+  "link-010": {},
+  "link-011": {},
+  "link-012": {},
+  "link-013": {},
+  "link-014": {},
+  "link-015": {},
+  "link-016": {},
+  "link-017": {},
+  "link-018": {},
+  "link-019": {},
+  "link-020": {},
+  "link-021": {},
+  "link-022": {},
+  "link-023": {},
+  "link-024": {},
+  "link-025": {},
+  "pronto-para-enviar": {
+   "alvos": {
+    "plimm": {
+     "x": 944.5625,
+     "y": 507.34375,
+     "w": 99.4375,
+     "h": 36,
+     "r": 18
+    },
+    "caixa": {
+     "x": 384,
+     "y": 387.34375,
+     "w": 672,
+     "h": 168,
+     "r": 24
+    }
+   }
+  },
+  "chat-1": {
+   "alvos": {
+    "campo": {
+     "x": 430,
+     "y": 686,
+     "w": 648,
+     "h": 40,
+     "r": 0
+    },
+    "pular": {
+     "x": 418,
+     "y": 549,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16
+    },
+    "criar": {
+     "x": 1180,
+     "y": 742,
+     "w": 232,
+     "h": 40,
+     "r": 20
+    },
+    "log": {
+     "x": 340,
+     "y": 78,
+     "w": 828,
+     "h": 592,
+     "r": 0
+    }
+   },
+   "camadas": [
+    {
+     "x": 84,
+     "y": 16,
+     "w": 256,
+     "h": 778,
+     "r": 24,
+     "id": "conversas Marca da Bia Legenda do óleo de pequi "
+    },
+    {
+     "x": 1168,
+     "y": 16,
+     "w": 256,
+     "h": 778,
+     "r": 24,
+     "id": "plano Os pontos que toda marca precisa, mais os "
+    },
+    {
+     "x": 619.609375,
+     "y": 102,
+     "w": 470.390625,
+     "h": 93.125,
+     "r": 20,
+     "id": "Você: Faço cosméticos naturais em Ribeirão Preto"
+    },
+    {
+     "x": 553.734375,
+     "y": 203.125,
+     "w": 536.265625,
+     "h": 32,
+     "r": 0,
+     "id": "oleo-de-pequi.jpg colheita-pequi.jpg catalogo-ra"
+    },
+    {
+     "x": 418,
+     "y": 259.125,
+     "w": 672,
+     "h": 137.5,
+     "r": 0,
+     "id": "Oi, Bia! Li a sua ideia e os 3 materiais que voc"
+    },
+    {
+     "x": 418,
+     "y": 420.625,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Pra começar: o que você vende hoje, e o que mais"
+    },
+    {
+     "x": 418,
+     "y": 509,
+     "w": 216.625,
+     "h": 32,
+     "r": 16,
+     "id": "Hidratantes e óleos corporais"
+    },
+    {
+     "x": 642.625,
+     "y": 509,
+     "w": 167.46875,
+     "h": 32,
+     "r": 16,
+     "id": "Sabonetes artesanais"
+    },
+    {
+     "x": 818.09375,
+     "y": 509,
+     "w": 129.125,
+     "h": 32,
+     "r": 16,
+     "id": "Kits de presente"
+    },
+    {
+     "x": 418,
+     "y": 549,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16,
+     "id": "Pular, você decide"
+    }
+   ],
+   "plano": [
+    {
+     "x": 1180,
+     "y": 236.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "O negócio em conversa agora Pular"
+    },
+    {
+     "x": 1180,
+     "y": 278.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Objetivos falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 320.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Público falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 362.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Mercado e concorrentes falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 404.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Localização e canais falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 446.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Produto e diferencial falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 488.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Personalidade falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 530.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Referências falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 618.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Ingredientes e origem falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 660.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Embalagem e rótulo falta conversar"
+    }
+   ]
+  },
+  "resposta-000": {},
+  "resposta-001": {},
+  "resposta-002": {},
+  "resposta-003": {},
+  "resposta-004": {},
+  "resposta-005": {},
+  "resposta-006": {},
+  "resposta-007": {},
+  "resposta-008": {},
+  "resposta-009": {},
+  "resposta-010": {},
+  "resposta-011": {},
+  "resposta-012": {},
+  "resposta-013": {},
+  "resposta-014": {},
+  "resposta-015": {},
+  "resposta-016": {},
+  "resposta-017": {},
+  "resposta-018": {},
+  "resposta-019": {},
+  "resposta-020": {},
+  "resposta-021": {},
+  "resposta-022": {},
+  "resposta-023": {},
+  "resposta-024": {},
+  "resposta-025": {},
+  "resposta-026": {},
+  "resposta-027": {},
+  "resposta-028": {},
+  "resposta-029": {},
+  "resposta-030": {},
+  "resposta-031": {},
+  "resposta-032": {},
+  "resposta-033": {},
+  "resposta-034": {},
+  "resposta-035": {},
+  "resposta-036": {},
+  "resposta-037": {},
+  "resposta-038": {},
+  "resposta-039": {},
+  "resposta-040": {},
+  "resposta-041": {},
+  "resposta-042": {},
+  "resposta-043": {},
+  "resposta-044": {},
+  "resposta-045": {},
+  "resposta-046": {},
+  "resposta-047": {},
+  "resposta-048": {},
+  "resposta-049": {},
+  "resposta-050": {},
+  "resposta-051": {},
+  "resposta-052": {},
+  "resposta-053": {},
+  "resposta-054": {},
+  "resposta-055": {},
+  "resposta-056": {},
+  "resposta-057": {},
+  "resposta-058": {},
+  "resposta-059": {},
+  "resposta-060": {},
+  "resposta-061": {},
+  "resposta-062": {},
+  "resposta-063": {},
+  "chat-1-escrito": {
+   "alvos": {
+    "campo": {
+     "x": 430,
+     "y": 686,
+     "w": 648,
+     "h": 40,
+     "r": 0
+    }
+   }
+  },
+  "chat-2": {
+   "alvos": {
+    "sugestao": {
+     "x": 418,
+     "y": 573.125,
+     "w": 188.84375,
+     "h": 32,
+     "r": 16
+    },
+    "pular": {
+     "x": 418,
+     "y": 613.125,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16
+    },
+    "criar": {
+     "x": 1180,
+     "y": 742,
+     "w": 232,
+     "h": 40,
+     "r": 20
+    },
+    "log": {
+     "x": 340,
+     "y": 78,
+     "w": 828,
+     "h": 592,
+     "r": 0
+    }
+   },
+   "camadas": [
+    {
+     "x": 619.609375,
+     "y": -15,
+     "w": 470.390625,
+     "h": 93.125,
+     "r": 20,
+     "id": "Você: Faço cosméticos naturais em Ribeirão Preto"
+    },
+    {
+     "x": 553.734375,
+     "y": 86.125,
+     "w": 536.265625,
+     "h": 32,
+     "r": 0,
+     "id": "oleo-de-pequi.jpg colheita-pequi.jpg catalogo-ra"
+    },
+    {
+     "x": 418,
+     "y": 142.125,
+     "w": 672,
+     "h": 137.5,
+     "r": 0,
+     "id": "Oi, Bia! Li a sua ideia e os 3 materiais que voc"
+    },
+    {
+     "x": 418,
+     "y": 303.625,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Pra começar: o que você vende hoje, e o que mais"
+    },
+    {
+     "x": 619.609375,
+     "y": 392,
+     "w": 470.390625,
+     "h": 68.75,
+     "r": 20,
+     "id": "Você: Hidratantes e óleos corporais. O óleo de p"
+    },
+    {
+     "x": 418,
+     "y": 484.75,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Anotado. Onde você quer que a marca esteja daqui"
+    },
+    {
+     "x": 418,
+     "y": 573.125,
+     "w": 188.84375,
+     "h": 32,
+     "r": 16,
+     "id": "Entrar em lojas da região"
+    },
+    {
+     "x": 614.84375,
+     "y": 573.125,
+     "w": 190.609375,
+     "h": 32,
+     "r": 16,
+     "id": "Vender para o Brasil todo"
+    },
+    {
+     "x": 813.453125,
+     "y": 573.125,
+     "w": 232.234375,
+     "h": 32,
+     "r": 16,
+     "id": "Dobrar as vendas no Instagram"
+    },
+    {
+     "x": 418,
+     "y": 613.125,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16,
+     "id": "Pular, você decide"
+    }
+   ],
+   "plano": [
+    {
+     "x": 1180,
+     "y": 236.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "O negócio respondido"
+    },
+    {
+     "x": 1180,
+     "y": 278.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Objetivos em conversa agora Pular"
+    },
+    {
+     "x": 1180,
+     "y": 320.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Público falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 362.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Mercado e concorrentes falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 404.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Localização e canais falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 446.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Produto e diferencial falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 488.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Personalidade falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 530.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Referências falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 618.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Ingredientes e origem falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 660.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Embalagem e rótulo falta conversar"
+    }
+   ]
+  },
+  "chat-3": {
+   "alvos": {
+    "pular": {
+     "x": 418,
+     "y": 613.25,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16
+    },
+    "criar": {
+     "x": 1180,
+     "y": 742,
+     "w": 232,
+     "h": 40,
+     "r": 20
+    },
+    "log": {
+     "x": 340,
+     "y": 78,
+     "w": 828,
+     "h": 592,
+     "r": 0
+    }
+   },
+   "camadas": [
+    {
+     "x": 619.609375,
+     "y": -196,
+     "w": 470.390625,
+     "h": 93.125,
+     "r": 20,
+     "id": "Você: Faço cosméticos naturais em Ribeirão Preto"
+    },
+    {
+     "x": 553.734375,
+     "y": -94.875,
+     "w": 536.265625,
+     "h": 32,
+     "r": 0,
+     "id": "oleo-de-pequi.jpg colheita-pequi.jpg catalogo-ra"
+    },
+    {
+     "x": 418,
+     "y": -38.875,
+     "w": 672,
+     "h": 137.5,
+     "r": 0,
+     "id": "Oi, Bia! Li a sua ideia e os 3 materiais que voc"
+    },
+    {
+     "x": 418,
+     "y": 122.625,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Pra começar: o que você vende hoje, e o que mais"
+    },
+    {
+     "x": 619.609375,
+     "y": 211,
+     "w": 470.390625,
+     "h": 68.75,
+     "r": 20,
+     "id": "Você: Hidratantes e óleos corporais. O óleo de p"
+    },
+    {
+     "x": 418,
+     "y": 303.75,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Anotado. Onde você quer que a marca esteja daqui"
+    },
+    {
+     "x": 869.40625,
+     "y": 392.125,
+     "w": 220.59375,
+     "h": 44.375,
+     "r": 20,
+     "id": "Você: Entrar em lojas da região"
+    },
+    {
+     "x": 418,
+     "y": 460.5,
+     "w": 672,
+     "h": 88.75,
+     "r": 0,
+     "id": "Boa, isso ajuda muito. Quem compra mais de você?"
+    },
+    {
+     "x": 418,
+     "y": 573.25,
+     "w": 191.34375,
+     "h": 32,
+     "r": 16,
+     "id": "Mulheres de 25 a 40 anos"
+    },
+    {
+     "x": 617.34375,
+     "y": 573.25,
+     "w": 221.078125,
+     "h": 32,
+     "r": 16,
+     "id": "Quem compra pra presentear"
+    },
+    {
+     "x": 846.421875,
+     "y": 573.25,
+     "w": 160.203125,
+     "h": 32,
+     "r": 16,
+     "id": "Gente que lê o rótulo"
+    },
+    {
+     "x": 418,
+     "y": 613.25,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16,
+     "id": "Pular, você decide"
+    }
+   ],
+   "plano": [
+    {
+     "x": 1180,
+     "y": 236.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "O negócio respondido"
+    },
+    {
+     "x": 1180,
+     "y": 278.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Objetivos respondido"
+    },
+    {
+     "x": 1180,
+     "y": 320.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Público em conversa agora Pular"
+    },
+    {
+     "x": 1180,
+     "y": 362.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Mercado e concorrentes falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 404.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Localização e canais falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 446.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Produto e diferencial falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 488.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Personalidade falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 530.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Referências falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 618.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Ingredientes e origem falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 660.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Embalagem e rótulo falta conversar"
+    }
+   ]
+  },
+  "chat-4": {
+   "alvos": {
+    "pular": {
+     "x": 418,
+     "y": 613.375,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16
+    },
+    "criar": {
+     "x": 1180,
+     "y": 742,
+     "w": 232,
+     "h": 40,
+     "r": 20
+    },
+    "log": {
+     "x": 340,
+     "y": 78,
+     "w": 828,
+     "h": 592,
+     "r": 0
+    }
+   },
+   "camadas": [
+    {
+     "x": 619.609375,
+     "y": -377,
+     "w": 470.390625,
+     "h": 93.125,
+     "r": 20,
+     "id": "Você: Faço cosméticos naturais em Ribeirão Preto"
+    },
+    {
+     "x": 553.734375,
+     "y": -275.875,
+     "w": 536.265625,
+     "h": 32,
+     "r": 0,
+     "id": "oleo-de-pequi.jpg colheita-pequi.jpg catalogo-ra"
+    },
+    {
+     "x": 418,
+     "y": -219.875,
+     "w": 672,
+     "h": 137.5,
+     "r": 0,
+     "id": "Oi, Bia! Li a sua ideia e os 3 materiais que voc"
+    },
+    {
+     "x": 418,
+     "y": -58.375,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Pra começar: o que você vende hoje, e o que mais"
+    },
+    {
+     "x": 619.609375,
+     "y": 30,
+     "w": 470.390625,
+     "h": 68.75,
+     "r": 20,
+     "id": "Você: Hidratantes e óleos corporais. O óleo de p"
+    },
+    {
+     "x": 418,
+     "y": 122.75,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Anotado. Onde você quer que a marca esteja daqui"
+    },
+    {
+     "x": 869.40625,
+     "y": 211.125,
+     "w": 220.59375,
+     "h": 44.375,
+     "r": 20,
+     "id": "Você: Entrar em lojas da região"
+    },
+    {
+     "x": 418,
+     "y": 279.5,
+     "w": 672,
+     "h": 88.75,
+     "r": 0,
+     "id": "Boa, isso ajuda muito. Quem compra mais de você?"
+    },
+    {
+     "x": 885.390625,
+     "y": 392.25,
+     "w": 204.609375,
+     "h": 44.375,
+     "r": 20,
+     "id": "Você: Pula esse, você decide."
+    },
+    {
+     "x": 418,
+     "y": 460.625,
+     "w": 672,
+     "h": 88.75,
+     "r": 0,
+     "id": "Combinado, esse ponto fica comigo. Quais marcas "
+    },
+    {
+     "x": 418,
+     "y": 573.375,
+     "w": 156.921875,
+     "h": 32,
+     "r": 16,
+     "id": "Marcas de farmácia"
+    },
+    {
+     "x": 582.921875,
+     "y": 573.375,
+     "w": 184.65625,
+     "h": 32,
+     "r": 16,
+     "id": "Outros ateliês da cidade"
+    },
+    {
+     "x": 775.578125,
+     "y": 573.375,
+     "w": 202.40625,
+     "h": 32,
+     "r": 16,
+     "id": "Marcas grandes de natural"
+    },
+    {
+     "x": 418,
+     "y": 613.375,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16,
+     "id": "Pular, você decide"
+    }
+   ],
+   "plano": [
+    {
+     "x": 1180,
+     "y": 236.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "O negócio respondido"
+    },
+    {
+     "x": 1180,
+     "y": 278.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Objetivos respondido"
+    },
+    {
+     "x": 1180,
+     "y": 320.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Público o Hattie decide"
+    },
+    {
+     "x": 1180,
+     "y": 362.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Mercado e concorrentes em conversa agora Pular"
+    },
+    {
+     "x": 1180,
+     "y": 404.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Localização e canais falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 446.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Produto e diferencial falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 488.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Personalidade falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 530.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Referências falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 618.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Ingredientes e origem falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 660.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Embalagem e rótulo falta conversar"
+    }
+   ]
+  },
+  "chat-5": {
+   "alvos": {
+    "pular": {
+     "x": 836.234375,
+     "y": 612.5,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16
+    },
+    "criar": {
+     "x": 1180,
+     "y": 742,
+     "w": 232,
+     "h": 40,
+     "r": 20
+    },
+    "log": {
+     "x": 340,
+     "y": 78,
+     "w": 828,
+     "h": 592,
+     "r": 0
+    }
+   },
+   "camadas": [
+    {
+     "x": 619.609375,
+     "y": -519,
+     "w": 470.390625,
+     "h": 93.125,
+     "r": 20,
+     "id": "Você: Faço cosméticos naturais em Ribeirão Preto"
+    },
+    {
+     "x": 553.734375,
+     "y": -417.875,
+     "w": 536.265625,
+     "h": 32,
+     "r": 0,
+     "id": "oleo-de-pequi.jpg colheita-pequi.jpg catalogo-ra"
+    },
+    {
+     "x": 418,
+     "y": -361.875,
+     "w": 672,
+     "h": 137.5,
+     "r": 0,
+     "id": "Oi, Bia! Li a sua ideia e os 3 materiais que voc"
+    },
+    {
+     "x": 418,
+     "y": -200.375,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Pra começar: o que você vende hoje, e o que mais"
+    },
+    {
+     "x": 619.609375,
+     "y": -112,
+     "w": 470.390625,
+     "h": 68.75,
+     "r": 20,
+     "id": "Você: Hidratantes e óleos corporais. O óleo de p"
+    },
+    {
+     "x": 418,
+     "y": -19.25,
+     "w": 672,
+     "h": 64.375,
+     "r": 0,
+     "id": "Anotado. Onde você quer que a marca esteja daqui"
+    },
+    {
+     "x": 869.40625,
+     "y": 69.125,
+     "w": 220.59375,
+     "h": 44.375,
+     "r": 20,
+     "id": "Você: Entrar em lojas da região"
+    },
+    {
+     "x": 418,
+     "y": 137.5,
+     "w": 672,
+     "h": 88.75,
+     "r": 0,
+     "id": "Boa, isso ajuda muito. Quem compra mais de você?"
+    },
+    {
+     "x": 885.390625,
+     "y": 250.25,
+     "w": 204.609375,
+     "h": 44.375,
+     "r": 20,
+     "id": "Você: Pula esse, você decide."
+    },
+    {
+     "x": 418,
+     "y": 318.625,
+     "w": 672,
+     "h": 88.75,
+     "r": 0,
+     "id": "Combinado, esse ponto fica comigo. Quais marcas "
+    },
+    {
+     "x": 885.390625,
+     "y": 431.375,
+     "w": 204.609375,
+     "h": 44.375,
+     "r": 20,
+     "id": "Você: Pula esse, você decide."
+    },
+    {
+     "x": 418,
+     "y": 499.75,
+     "w": 672,
+     "h": 88.75,
+     "r": 0,
+     "id": "Combinado, esse ponto fica comigo. Onde você ven"
+    },
+    {
+     "x": 418,
+     "y": 612.5,
+     "w": 176.078125,
+     "h": 32,
+     "r": 16,
+     "id": "Instagram e WhatsApp"
+    },
+    {
+     "x": 602.078125,
+     "y": 612.5,
+     "w": 129.71875,
+     "h": 32,
+     "r": 16,
+     "id": "Feiras e eventos"
+    },
+    {
+     "x": 739.796875,
+     "y": 612.5,
+     "w": 88.4375,
+     "h": 32,
+     "r": 16,
+     "id": "Loja física"
+    },
+    {
+     "x": 836.234375,
+     "y": 612.5,
+     "w": 163.609375,
+     "h": 32,
+     "r": 16,
+     "id": "Pular, você decide"
+    }
+   ],
+   "plano": [
+    {
+     "x": 1180,
+     "y": 236.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "O negócio respondido"
+    },
+    {
+     "x": 1180,
+     "y": 278.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Objetivos respondido"
+    },
+    {
+     "x": 1180,
+     "y": 320.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Público o Hattie decide"
+    },
+    {
+     "x": 1180,
+     "y": 362.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Mercado e concorrentes o Hattie decide"
+    },
+    {
+     "x": 1180,
+     "y": 404.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Localização e canais em conversa agora Pular"
+    },
+    {
+     "x": 1180,
+     "y": 446.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Produto e diferencial falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 488.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Personalidade falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 530.484375,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Referências falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 618.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Ingredientes e origem falta conversar"
+    },
+    {
+     "x": 1180,
+     "y": 660.78125,
+     "w": 232,
+     "h": 40,
+     "r": 12,
+     "id": "Embalagem e rótulo falta conversar"
+    }
+   ]
+  },
+  "diferenciais-0": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card1": {
+     "x": 553.328125,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card2": {
+     "x": 898.65625,
+     "y": 412.59375,
+     "w": 333.34375,
+     "h": 132.59375,
+     "r": 24
+    }
+   },
+   "camadas": [
+    {
+     "x": 208,
+     "y": 116,
+     "w": 1024,
+     "h": 44,
+     "r": 0,
+     "id": "o que te diferencia"
+    },
+    {
+     "x": 208,
+     "y": 172,
+     "w": 663.15625,
+     "h": 72,
+     "r": 0,
+     "id": "Bia, separei o que a Raiz Natural tem de diferen"
+    },
+    {
+     "x": 208,
+     "y": 713.78125,
+     "w": 672,
+     "h": 68.1875,
+     "r": 0,
+     "id": "Faltou algum diferencial? Escreva o seu Adiciona"
+    },
+    {
+     "x": 0,
+     "y": 738,
+     "w": 1440,
+     "h": 72,
+     "r": 0,
+     "id": "Escolha mais 3 para continuar. Continuar"
+    },
+    {
+     "x": 208,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Origem rastreável por lote sugestão Funcional Ca"
+    },
+    {
+     "x": 553.328125,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Fórmulas curtas sugestão Funcional Poucos ingred"
+    },
+    {
+     "x": 898.65625,
+     "y": 268,
+     "w": 333.34375,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Versão sem perfume Funcional Opção para pele sen"
+    },
+    {
+     "x": 208,
+     "y": 412.59375,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Um momento só seu Emocional O ritual de cuidado "
+    },
+    {
+     "x": 553.328125,
+     "y": 412.59375,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Confiança de saber o que usa Emocional Ler o rót"
+    },
+    {
+     "x": 898.65625,
+     "y": 412.59375,
+     "w": 333.34375,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Renda para quem colhe sugestão Social Parte de c"
+    },
+    {
+     "x": 208,
+     "y": 557.1875,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Atendimento de perto sugestão Social Conversa pe"
+    },
+    {
+     "x": 553.328125,
+     "y": 557.1875,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Vidro âmbar retornável Ambiental Frasco que volt"
+    },
+    {
+     "x": 898.65625,
+     "y": 557.1875,
+     "w": 333.34375,
+     "h": 132.59375,
+     "r": 24,
+     "id": "Extração sem desmatamento Ambiental Ingredientes"
+    }
+   ]
+  },
+  "diferenciais-1": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card1": {
+     "x": 553.328125,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card2": {
+     "x": 898.65625,
+     "y": 412.59375,
+     "w": 333.34375,
+     "h": 132.59375,
+     "r": 24
+    }
+   }
+  },
+  "diferenciais-2": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card1": {
+     "x": 553.328125,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card2": {
+     "x": 898.65625,
+     "y": 412.59375,
+     "w": 333.34375,
+     "h": 132.59375,
+     "r": 24
+    }
+   }
+  },
+  "diferenciais-3": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card1": {
+     "x": 553.328125,
+     "y": 268,
+     "w": 333.328125,
+     "h": 132.59375,
+     "r": 24
+    },
+    "card2": {
+     "x": 898.65625,
+     "y": 412.59375,
+     "w": 333.34375,
+     "h": 132.59375,
+     "r": 24
+    }
+   }
+  },
+  "diferenciais-fim": {
+   "alvos": {
+    "continuar": {
+     "x": 1105.203125,
+     "y": 754,
+     "w": 126.796875,
+     "h": 40,
+     "r": 20
+    }
+   }
+  },
+  "personalidade-0": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card1": {
+     "x": 622.390625,
+     "y": 292,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card2": {
+     "x": 1036.796875,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    }
+   },
+   "camadas": [
+    {
+     "x": 208,
+     "y": 116,
+     "w": 1024,
+     "h": 44,
+     "r": 0,
+     "id": "o jeito da marca"
+    },
+    {
+     "x": 208,
+     "y": 172,
+     "w": 663.15625,
+     "h": 96,
+     "r": 0,
+     "id": "Se a Raiz Natural fosse uma pessoa, como ela ser"
+    },
+    {
+     "x": 208,
+     "y": 716.96875,
+     "w": 672,
+     "h": 68.1875,
+     "r": 0,
+     "id": "Faltou alguma palavra? Escreva a sua Adicionar"
+    },
+    {
+     "x": 0,
+     "y": 738,
+     "w": 1440,
+     "h": 72,
+     "r": 0,
+     "id": "Voltar Escolha mais 3 para continuar. Continuar"
+    },
+    {
+     "x": 208,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24,
+     "id": "calma sugestão Sem pressa e sem urgência de vend"
+    },
+    {
+     "x": 415.1875,
+     "y": 292,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24,
+     "id": "artesanal Feita à mão, em lote pequeno, com a ma"
+    },
+    {
+     "x": 622.390625,
+     "y": 292,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24,
+     "id": "acolhedora sugestão Recebe cada cliente como alg"
+    },
+    {
+     "x": 829.59375,
+     "y": 292,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24,
+     "id": "confiável Cumpre o que promete e mostra as prova"
+    },
+    {
+     "x": 1036.796875,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24,
+     "id": "honesta sugestão Diz o que o produto faz e mostr"
+    },
+    {
+     "x": 208,
+     "y": 498.484375,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24,
+     "id": "leve Bem-humorada na medida, sem peso e sem dram"
+    },
+    {
+     "x": 415.1875,
+     "y": 498.484375,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24,
+     "id": "curiosa sugestão Gosta de descobrir e dividir o "
+    },
+    {
+     "x": 622.390625,
+     "y": 498.484375,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24,
+     "id": "engajada Toma partido pelo cerrado e por quem co"
+    },
+    {
+     "x": 829.59375,
+     "y": 498.484375,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24,
+     "id": "simples sugestão Despojada, sem luxo de vitrine."
+    },
+    {
+     "x": 1036.796875,
+     "y": 498.484375,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24,
+     "id": "sensorial Fala de cheiro, textura e toque antes "
+    }
+   ]
+  },
+  "personalidade-1": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card1": {
+     "x": 622.390625,
+     "y": 292,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card2": {
+     "x": 1036.796875,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    }
+   }
+  },
+  "personalidade-2": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card1": {
+     "x": 622.390625,
+     "y": 292,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card2": {
+     "x": 1036.796875,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    }
+   }
+  },
+  "personalidade-3": {
+   "alvos": {
+    "card0": {
+     "x": 208,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card1": {
+     "x": 622.390625,
+     "y": 292,
+     "w": 195.203125,
+     "h": 194.484375,
+     "r": 24
+    },
+    "card2": {
+     "x": 1036.796875,
+     "y": 292,
+     "w": 195.1875,
+     "h": 194.484375,
+     "r": 24
+    }
+   }
+  },
+  "personalidade-fim": {
+   "alvos": {
+    "continuar": {
+     "x": 1105.203125,
+     "y": 754,
+     "w": 126.796875,
+     "h": 40,
+     "r": 20
+    }
+   }
+  },
+  "nome-0": {
+   "alvos": {
+    "aposta": {
+     "x": 208,
+     "y": 268,
+     "w": 506,
+     "h": 479.609375,
+     "r": 24
+    },
+    "amostra": {
+     "x": 220,
+     "y": 280,
+     "w": 482,
+     "h": 196.5625,
+     "r": 16
+    }
+   },
+   "camadas": [
+    {
+     "x": 208,
+     "y": 116,
+     "w": 1024,
+     "h": 44,
+     "r": 0,
+     "id": "escolha o nome"
+    },
+    {
+     "x": 208,
+     "y": 172,
+     "w": 663.15625,
+     "h": 72,
+     "r": 0,
+     "id": "Com os diferenciais e o jeito da marca definidos"
+    },
+    {
+     "x": 0,
+     "y": 738,
+     "w": 1440,
+     "h": 72,
+     "r": 0,
+     "id": "Voltar Continuar"
+    },
+    {
+     "x": 208,
+     "y": 268,
+     "w": 506,
+     "h": 479.609375,
+     "r": 24,
+     "id": "Raiz Natural Domínio livre Instagram livre INPI "
+    },
+    {
+     "x": 726,
+     "y": 268,
+     "w": 506,
+     "h": 479.609375,
+     "r": 24,
+     "id": "Lote Domínio livre Instagram livre INPI livre So"
+    },
+    {
+     "x": 208,
+     "y": 759.609375,
+     "w": 506,
+     "h": 479.609375,
+     "r": 24,
+     "id": "Pequi & Calma Domínio livre Instagram livre INPI"
+    },
+    {
+     "x": 726,
+     "y": 759.609375,
+     "w": 506,
+     "h": 479.609375,
+     "r": 24,
+     "id": "Cerrado Vivo Domínio em uso Instagram livre INPI"
+    }
+   ]
+  },
+  "nome-fim": {
+   "alvos": {
+    "continuar": {
+     "x": 1105.203125,
+     "y": 754,
+     "w": 126.796875,
+     "h": 40,
+     "r": 20
+    }
+   }
+  },
+  "cores-0": {
+   "alvos": {
+    "aposta": {
+     "x": 208,
+     "y": 244,
+     "w": 333.328125,
+     "h": 466.59375,
+     "r": 24
+    },
+    "amostra": {
+     "x": 220,
+     "y": 256,
+     "w": 309.328125,
+     "h": 231.8125,
+     "r": 0
+    }
+   },
+   "camadas": [
+    {
+     "x": 208,
+     "y": 116,
+     "w": 1024,
+     "h": 44,
+     "r": 0,
+     "id": "escolha as cores"
+    },
+    {
+     "x": 208,
+     "y": 172,
+     "w": 663.15625,
+     "h": 48,
+     "r": 0,
+     "id": "Agora as cores. Montei três paletas a partir do "
+    },
+    {
+     "x": 0,
+     "y": 738,
+     "w": 1440,
+     "h": 72,
+     "r": 0,
+     "id": "Voltar Continuar"
+    },
+    {
+     "x": 208,
+     "y": 244,
+     "w": 333.328125,
+     "h": 466.59375,
+     "r": 24,
+     "id": "verde-mata #2F4A3A argila #C9A27E creme #F2EBDD "
+    },
+    {
+     "x": 553.328125,
+     "y": 244,
+     "w": 333.328125,
+     "h": 466.59375,
+     "r": 24,
+     "id": "terracota #9A4A2C pequi #D9A441 areia #F3E6D0 ca"
+    },
+    {
+     "x": 898.65625,
+     "y": 244,
+     "w": 333.34375,
+     "h": 466.59375,
+     "r": 24,
+     "id": "buriti #4F6B3A sálvia #A8B89A linho #F4F1E8 musg"
+    }
+   ]
+  },
+  "cores-fim": {
+   "alvos": {
+    "continuar": {
+     "x": 1105.203125,
+     "y": 754,
+     "w": 126.796875,
+     "h": 40,
+     "r": 20
+    }
+   }
+  },
+  "tipografia-0": {
+   "alvos": {
+    "aposta": {
+     "x": 208,
+     "y": 244,
+     "w": 333.328125,
+     "h": 492.890625,
+     "r": 24
+    },
+    "amostra": {
+     "x": 220,
+     "y": 256,
+     "w": 309.328125,
+     "h": 193.328125,
+     "r": 16
+    }
+   },
+   "camadas": [
+    {
+     "x": 208,
+     "y": 116,
+     "w": 1024,
+     "h": 44,
+     "r": 0,
+     "id": "escolha as letras"
+    },
+    {
+     "x": 208,
+     "y": 172,
+     "w": 663.15625,
+     "h": 48,
+     "r": 0,
+     "id": "Cada combinação tem uma fonte para títulos, uma "
+    },
+    {
+     "x": 0,
+     "y": 738,
+     "w": 1440,
+     "h": 72,
+     "r": 0,
+     "id": "Voltar Continuar"
+    },
+    {
+     "x": 208,
+     "y": 244,
+     "w": 333.328125,
+     "h": 492.890625,
+     "r": 24,
+     "id": "Cuidado que vem da raiz. O pequi deste hidratant"
+    },
+    {
+     "x": 553.328125,
+     "y": 244,
+     "w": 333.328125,
+     "h": 492.890625,
+     "r": 24,
+     "id": "Cuidado que vem da raiz. O pequi deste hidratant"
+    },
+    {
+     "x": 898.65625,
+     "y": 244,
+     "w": 333.34375,
+     "h": 492.890625,
+     "r": 24,
+     "id": "Cuidado que vem da raiz. O pequi deste hidratant"
+    }
+   ]
+  },
+  "tipografia-fim": {
+   "alvos": {
+    "continuar": {
+     "x": 1105.203125,
+     "y": 754,
+     "w": 126.796875,
+     "h": 40,
+     "r": 20
+    }
+   }
+  },
+  "logo-0": {
+   "alvos": {
+    "aposta": {
+     "x": 208,
+     "y": 244,
+     "w": 333.328125,
+     "h": 557,
+     "r": 24
+    },
+    "amostra": {
+     "x": 220,
+     "y": 256,
+     "w": 309.328125,
+     "h": 261.328125,
+     "r": 16
+    }
+   },
+   "camadas": [
+    {
+     "x": 208,
+     "y": 116,
+     "w": 1024,
+     "h": 44,
+     "r": 0,
+     "id": "escolha o logo"
+    },
+    {
+     "x": 208,
+     "y": 172,
+     "w": 663.15625,
+     "h": 48,
+     "r": 0,
+     "id": "Por último, o logo. São três caminhos a partir d"
+    },
+    {
+     "x": 0,
+     "y": 738,
+     "w": 1440,
+     "h": 72,
+     "r": 0,
+     "id": "Voltar montar minha marca"
+    },
+    {
+     "x": 208,
+     "y": 244,
+     "w": 333.328125,
+     "h": 557,
+     "r": 24,
+     "id": "Raiz Natural Raiz em gota minha aposta Uma gota "
+    },
+    {
+     "x": 553.328125,
+     "y": 244,
+     "w": 333.328125,
+     "h": 557,
+     "r": 24,
+     "id": "Raiz Natural Selo de lote Um selo circular como "
+    },
+    {
+     "x": 898.65625,
+     "y": 244,
+     "w": 333.34375,
+     "h": 557,
+     "r": 24,
+     "id": "RN Raiz Natural RN RN Monograma As iniciais da m"
+    }
+   ]
+  },
+  "logo-fim": {
+   "alvos": {
+    "continuar": {
+     "x": 1015.390625,
+     "y": 756,
+     "w": 216.609375,
+     "h": 36,
+     "r": 18
+    }
+   }
+  },
+  "pronta": {
+   "alvos": {},
+   "camadas": [
+    {
+     "x": 647.390625,
+     "y": 104,
+     "w": 145.203125,
+     "h": 40,
+     "r": 20,
+     "id": "SPAN tcharam"
+    },
+    {
+     "x": 506.125,
+     "y": 160,
+     "w": 427.75,
+     "h": 48,
+     "r": 0,
+     "id": "H1 olha como ficou, bia"
+    },
+    {
+     "x": 458.75,
+     "y": 224,
+     "w": 522.484375,
+     "h": 72,
+     "r": 0,
+     "id": "P Essa é a primeira versão da Raiz Natural"
+    },
+    {
+     "x": 208,
+     "y": 328,
+     "w": 1024,
+     "h": 247.59375,
+     "r": 32,
+     "id": "SECTION Raiz Natural Cuidado que vem da raiz."
+    },
+    {
+     "x": 208,
+     "y": 607.59375,
+     "w": 1024,
+     "h": 838,
+     "r": 0,
+     "id": "SECTION "
+    },
+    {
+     "x": 208,
+     "y": 607.59375,
+     "w": 1024,
+     "h": 576,
+     "r": 24,
+     "id": "FIGURE "
+    },
+    {
+     "x": 208,
+     "y": 1195.59375,
+     "w": 333.328125,
+     "h": 249.984375,
+     "r": 24,
+     "id": "FIGURE "
+    },
+    {
+     "x": 553.328125,
+     "y": 1195.59375,
+     "w": 333.328125,
+     "h": 249.984375,
+     "r": 24,
+     "id": "FIGURE "
+    },
+    {
+     "x": 898.65625,
+     "y": 1195.59375,
+     "w": 333.34375,
+     "h": 250,
+     "r": 24,
+     "id": "FIGURE "
+    },
+    {
+     "x": 208,
+     "y": 1830.453125,
+     "w": 1024,
+     "h": 318.1875,
+     "r": 0,
+     "id": "SECTION a marca no dia a dia Raiz Natural LOTE 1"
+    },
+    {
+     "x": 208,
+     "y": 2180.640625,
+     "w": 1024,
+     "h": 116.59375,
+     "r": 24,
+     "id": "SECTION agora, ponto por ponto São 23 decisões, "
+    }
+   ]
+  }
+ },
+ "digitacoes": {
+  "conta-nome": [
+   "conta-nome-000",
+   "conta-nome-001",
+   "conta-nome-002"
+  ],
+  "conta-email": [
+   "conta-email-000",
+   "conta-email-001",
+   "conta-email-002",
+   "conta-email-003",
+   "conta-email-004",
+   "conta-email-005",
+   "conta-email-006",
+   "conta-email-007",
+   "conta-email-008",
+   "conta-email-009",
+   "conta-email-010",
+   "conta-email-011",
+   "conta-email-012",
+   "conta-email-013",
+   "conta-email-014",
+   "conta-email-015",
+   "conta-email-016",
+   "conta-email-017",
+   "conta-email-018",
+   "conta-email-019",
+   "conta-email-020",
+   "conta-email-021"
+  ],
+  "conta-senha": [
+   "conta-senha-000",
+   "conta-senha-001",
+   "conta-senha-002",
+   "conta-senha-003",
+   "conta-senha-004",
+   "conta-senha-005",
+   "conta-senha-006",
+   "conta-senha-007",
+   "conta-senha-008"
+  ],
+  "briefing": [
+   "briefing-000",
+   "briefing-001",
+   "briefing-002",
+   "briefing-003",
+   "briefing-004",
+   "briefing-005",
+   "briefing-006",
+   "briefing-007",
+   "briefing-008",
+   "briefing-009",
+   "briefing-010",
+   "briefing-011",
+   "briefing-012",
+   "briefing-013",
+   "briefing-014",
+   "briefing-015",
+   "briefing-016",
+   "briefing-017",
+   "briefing-018",
+   "briefing-019",
+   "briefing-020",
+   "briefing-021",
+   "briefing-022",
+   "briefing-023",
+   "briefing-024",
+   "briefing-025",
+   "briefing-026",
+   "briefing-027",
+   "briefing-028",
+   "briefing-029",
+   "briefing-030",
+   "briefing-031",
+   "briefing-032",
+   "briefing-033",
+   "briefing-034",
+   "briefing-035",
+   "briefing-036",
+   "briefing-037",
+   "briefing-038",
+   "briefing-039",
+   "briefing-040",
+   "briefing-041",
+   "briefing-042",
+   "briefing-043",
+   "briefing-044",
+   "briefing-045",
+   "briefing-046",
+   "briefing-047",
+   "briefing-048",
+   "briefing-049",
+   "briefing-050",
+   "briefing-051",
+   "briefing-052",
+   "briefing-053",
+   "briefing-054",
+   "briefing-055",
+   "briefing-056",
+   "briefing-057",
+   "briefing-058",
+   "briefing-059",
+   "briefing-060",
+   "briefing-061",
+   "briefing-062",
+   "briefing-063",
+   "briefing-064",
+   "briefing-065",
+   "briefing-066",
+   "briefing-067",
+   "briefing-068",
+   "briefing-069",
+   "briefing-070",
+   "briefing-071",
+   "briefing-072",
+   "briefing-073",
+   "briefing-074",
+   "briefing-075",
+   "briefing-076",
+   "briefing-077",
+   "briefing-078",
+   "briefing-079",
+   "briefing-080",
+   "briefing-081",
+   "briefing-082",
+   "briefing-083",
+   "briefing-084",
+   "briefing-085",
+   "briefing-086",
+   "briefing-087",
+   "briefing-088",
+   "briefing-089",
+   "briefing-090",
+   "briefing-091",
+   "briefing-092",
+   "briefing-093",
+   "briefing-094",
+   "briefing-095",
+   "briefing-096",
+   "briefing-097",
+   "briefing-098",
+   "briefing-099",
+   "briefing-100",
+   "briefing-101",
+   "briefing-102",
+   "briefing-103",
+   "briefing-104",
+   "briefing-105",
+   "briefing-106"
+  ],
+  "link": [
+   "link-000",
+   "link-001",
+   "link-002",
+   "link-003",
+   "link-004",
+   "link-005",
+   "link-006",
+   "link-007",
+   "link-008",
+   "link-009",
+   "link-010",
+   "link-011",
+   "link-012",
+   "link-013",
+   "link-014",
+   "link-015",
+   "link-016",
+   "link-017",
+   "link-018",
+   "link-019",
+   "link-020",
+   "link-021",
+   "link-022",
+   "link-023",
+   "link-024",
+   "link-025"
+  ],
+  "resposta": [
+   "resposta-000",
+   "resposta-001",
+   "resposta-002",
+   "resposta-003",
+   "resposta-004",
+   "resposta-005",
+   "resposta-006",
+   "resposta-007",
+   "resposta-008",
+   "resposta-009",
+   "resposta-010",
+   "resposta-011",
+   "resposta-012",
+   "resposta-013",
+   "resposta-014",
+   "resposta-015",
+   "resposta-016",
+   "resposta-017",
+   "resposta-018",
+   "resposta-019",
+   "resposta-020",
+   "resposta-021",
+   "resposta-022",
+   "resposta-023",
+   "resposta-024",
+   "resposta-025",
+   "resposta-026",
+   "resposta-027",
+   "resposta-028",
+   "resposta-029",
+   "resposta-030",
+   "resposta-031",
+   "resposta-032",
+   "resposta-033",
+   "resposta-034",
+   "resposta-035",
+   "resposta-036",
+   "resposta-037",
+   "resposta-038",
+   "resposta-039",
+   "resposta-040",
+   "resposta-041",
+   "resposta-042",
+   "resposta-043",
+   "resposta-044",
+   "resposta-045",
+   "resposta-046",
+   "resposta-047",
+   "resposta-048",
+   "resposta-049",
+   "resposta-050",
+   "resposta-051",
+   "resposta-052",
+   "resposta-053",
+   "resposta-054",
+   "resposta-055",
+   "resposta-056",
+   "resposta-057",
+   "resposta-058",
+   "resposta-059",
+   "resposta-060",
+   "resposta-061",
+   "resposta-062",
+   "resposta-063"
+  ]
+ },
+ "filmes": {
+  "criando": [
+   {
+    "nome": "criando-0000",
+    "t": 0
+   },
+   {
+    "nome": "criando-0001",
+    "t": 0.017
+   },
+   {
+    "nome": "criando-0002",
+    "t": 0.033
+   },
+   {
+    "nome": "criando-0003",
+    "t": 0.05
+   },
+   {
+    "nome": "criando-0004",
+    "t": 0.067
+   },
+   {
+    "nome": "criando-0005",
+    "t": 0.083
+   },
+   {
+    "nome": "criando-0006",
+    "t": 0.1
+   },
+   {
+    "nome": "criando-0007",
+    "t": 0.117
+   },
+   {
+    "nome": "criando-0008",
+    "t": 0.133
+   },
+   {
+    "nome": "criando-0009",
+    "t": 0.15
+   },
+   {
+    "nome": "criando-0010",
+    "t": 0.167
+   },
+   {
+    "nome": "criando-0011",
+    "t": 0.183
+   },
+   {
+    "nome": "criando-0012",
+    "t": 0.2
+   },
+   {
+    "nome": "criando-0013",
+    "t": 0.217
+   },
+   {
+    "nome": "criando-0014",
+    "t": 0.233
+   },
+   {
+    "nome": "criando-0015",
+    "t": 0.25
+   },
+   {
+    "nome": "criando-0016",
+    "t": 0.267
+   },
+   {
+    "nome": "criando-0017",
+    "t": 0.283
+   },
+   {
+    "nome": "criando-0018",
+    "t": 0.3
+   },
+   {
+    "nome": "criando-0019",
+    "t": 0.317
+   },
+   {
+    "nome": "criando-0020",
+    "t": 0.333
+   },
+   {
+    "nome": "criando-0021",
+    "t": 0.35
+   },
+   {
+    "nome": "criando-0022",
+    "t": 0.367
+   },
+   {
+    "nome": "criando-0023",
+    "t": 0.383
+   },
+   {
+    "nome": "criando-0024",
+    "t": 0.4
+   },
+   {
+    "nome": "criando-0025",
+    "t": 0.417
+   },
+   {
+    "nome": "criando-0026",
+    "t": 0.433
+   },
+   {
+    "nome": "criando-0027",
+    "t": 0.45
+   },
+   {
+    "nome": "criando-0028",
+    "t": 0.467
+   },
+   {
+    "nome": "criando-0029",
+    "t": 0.483
+   },
+   {
+    "nome": "criando-0030",
+    "t": 0.5
+   },
+   {
+    "nome": "criando-0031",
+    "t": 0.517
+   },
+   {
+    "nome": "criando-0032",
+    "t": 0.533
+   },
+   {
+    "nome": "criando-0033",
+    "t": 0.55
+   },
+   {
+    "nome": "criando-0034",
+    "t": 0.567
+   },
+   {
+    "nome": "criando-0035",
+    "t": 0.583
+   },
+   {
+    "nome": "criando-0036",
+    "t": 0.6
+   },
+   {
+    "nome": "criando-0037",
+    "t": 0.617
+   },
+   {
+    "nome": "criando-0038",
+    "t": 0.633
+   },
+   {
+    "nome": "criando-0039",
+    "t": 0.65
+   },
+   {
+    "nome": "criando-0040",
+    "t": 0.667
+   },
+   {
+    "nome": "criando-0041",
+    "t": 0.683
+   },
+   {
+    "nome": "criando-0042",
+    "t": 0.7
+   },
+   {
+    "nome": "criando-0043",
+    "t": 0.717
+   },
+   {
+    "nome": "criando-0044",
+    "t": 0.733
+   },
+   {
+    "nome": "criando-0045",
+    "t": 0.75
+   },
+   {
+    "nome": "criando-0046",
+    "t": 0.767
+   },
+   {
+    "nome": "criando-0047",
+    "t": 0.783
+   },
+   {
+    "nome": "criando-0048",
+    "t": 0.8
+   },
+   {
+    "nome": "criando-0049",
+    "t": 0.817
+   },
+   {
+    "nome": "criando-0050",
+    "t": 0.833
+   },
+   {
+    "nome": "criando-0051",
+    "t": 0.85
+   },
+   {
+    "nome": "criando-0052",
+    "t": 0.867
+   },
+   {
+    "nome": "criando-0053",
+    "t": 0.883
+   },
+   {
+    "nome": "criando-0054",
+    "t": 0.9
+   },
+   {
+    "nome": "criando-0055",
+    "t": 0.917
+   },
+   {
+    "nome": "criando-0056",
+    "t": 0.933
+   },
+   {
+    "nome": "criando-0057",
+    "t": 0.95
+   },
+   {
+    "nome": "criando-0058",
+    "t": 0.967
+   },
+   {
+    "nome": "criando-0059",
+    "t": 0.983
+   },
+   {
+    "nome": "criando-0060",
+    "t": 1
+   },
+   {
+    "nome": "criando-0061",
+    "t": 1.017
+   },
+   {
+    "nome": "criando-0062",
+    "t": 1.033
+   },
+   {
+    "nome": "criando-0063",
+    "t": 1.05
+   },
+   {
+    "nome": "criando-0064",
+    "t": 1.067
+   },
+   {
+    "nome": "criando-0065",
+    "t": 1.083
+   },
+   {
+    "nome": "criando-0066",
+    "t": 1.1
+   },
+   {
+    "nome": "criando-0067",
+    "t": 1.117
+   },
+   {
+    "nome": "criando-0068",
+    "t": 1.133
+   },
+   {
+    "nome": "criando-0069",
+    "t": 1.15
+   },
+   {
+    "nome": "criando-0070",
+    "t": 1.167
+   },
+   {
+    "nome": "criando-0071",
+    "t": 1.183
+   },
+   {
+    "nome": "criando-0072",
+    "t": 1.2
+   },
+   {
+    "nome": "criando-0073",
+    "t": 1.217
+   },
+   {
+    "nome": "criando-0074",
+    "t": 1.233
+   },
+   {
+    "nome": "criando-0075",
+    "t": 1.25
+   },
+   {
+    "nome": "criando-0076",
+    "t": 1.267
+   },
+   {
+    "nome": "criando-0077",
+    "t": 1.283
+   },
+   {
+    "nome": "criando-0078",
+    "t": 1.3
+   },
+   {
+    "nome": "criando-0079",
+    "t": 1.317
+   },
+   {
+    "nome": "criando-0080",
+    "t": 1.333
+   },
+   {
+    "nome": "criando-0081",
+    "t": 1.35
+   },
+   {
+    "nome": "criando-0082",
+    "t": 1.367
+   },
+   {
+    "nome": "criando-0083",
+    "t": 1.383
+   },
+   {
+    "nome": "criando-0084",
+    "t": 1.4
+   },
+   {
+    "nome": "criando-0085",
+    "t": 1.417
+   },
+   {
+    "nome": "criando-0086",
+    "t": 1.433
+   },
+   {
+    "nome": "criando-0087",
+    "t": 1.45
+   },
+   {
+    "nome": "criando-0088",
+    "t": 1.467
+   },
+   {
+    "nome": "criando-0089",
+    "t": 1.483
+   },
+   {
+    "nome": "criando-0090",
+    "t": 1.5
+   },
+   {
+    "nome": "criando-0091",
+    "t": 1.517
+   },
+   {
+    "nome": "criando-0092",
+    "t": 1.533
+   },
+   {
+    "nome": "criando-0093",
+    "t": 1.55
+   },
+   {
+    "nome": "criando-0094",
+    "t": 1.567
+   },
+   {
+    "nome": "criando-0095",
+    "t": 1.583
+   },
+   {
+    "nome": "criando-0096",
+    "t": 1.6
+   },
+   {
+    "nome": "criando-0097",
+    "t": 1.617
+   },
+   {
+    "nome": "criando-0098",
+    "t": 1.633
+   },
+   {
+    "nome": "criando-0099",
+    "t": 1.65
+   },
+   {
+    "nome": "criando-0100",
+    "t": 1.667
+   },
+   {
+    "nome": "criando-0101",
+    "t": 1.683
+   },
+   {
+    "nome": "criando-0102",
+    "t": 1.7
+   },
+   {
+    "nome": "criando-0103",
+    "t": 1.717
+   },
+   {
+    "nome": "criando-0104",
+    "t": 1.733
+   },
+   {
+    "nome": "criando-0105",
+    "t": 1.75
+   },
+   {
+    "nome": "criando-0106",
+    "t": 1.767
+   },
+   {
+    "nome": "criando-0107",
+    "t": 1.783
+   },
+   {
+    "nome": "criando-0108",
+    "t": 1.8
+   },
+   {
+    "nome": "criando-0109",
+    "t": 1.817
+   },
+   {
+    "nome": "criando-0110",
+    "t": 1.833
+   },
+   {
+    "nome": "criando-0111",
+    "t": 1.85
+   },
+   {
+    "nome": "criando-0112",
+    "t": 1.867
+   },
+   {
+    "nome": "criando-0113",
+    "t": 1.883
+   },
+   {
+    "nome": "criando-0114",
+    "t": 1.9
+   },
+   {
+    "nome": "criando-0115",
+    "t": 1.917
+   },
+   {
+    "nome": "criando-0116",
+    "t": 1.933
+   },
+   {
+    "nome": "criando-0117",
+    "t": 1.95
+   },
+   {
+    "nome": "criando-0118",
+    "t": 1.967
+   },
+   {
+    "nome": "criando-0119",
+    "t": 1.983
+   },
+   {
+    "nome": "criando-0120",
+    "t": 2
+   },
+   {
+    "nome": "criando-0121",
+    "t": 2.017
+   },
+   {
+    "nome": "criando-0122",
+    "t": 2.033
+   },
+   {
+    "nome": "criando-0123",
+    "t": 2.05
+   },
+   {
+    "nome": "criando-0124",
+    "t": 2.067
+   },
+   {
+    "nome": "criando-0125",
+    "t": 2.083
+   },
+   {
+    "nome": "criando-0126",
+    "t": 2.1
+   },
+   {
+    "nome": "criando-0127",
+    "t": 2.117
+   },
+   {
+    "nome": "criando-0128",
+    "t": 2.133
+   },
+   {
+    "nome": "criando-0129",
+    "t": 2.15
+   },
+   {
+    "nome": "criando-0130",
+    "t": 2.167
+   },
+   {
+    "nome": "criando-0131",
+    "t": 2.183
+   },
+   {
+    "nome": "criando-0132",
+    "t": 2.2
+   },
+   {
+    "nome": "criando-0133",
+    "t": 2.217
+   },
+   {
+    "nome": "criando-0134",
+    "t": 2.233
+   },
+   {
+    "nome": "criando-0135",
+    "t": 2.25
+   },
+   {
+    "nome": "criando-0136",
+    "t": 2.267
+   },
+   {
+    "nome": "criando-0137",
+    "t": 2.283
+   },
+   {
+    "nome": "criando-0138",
+    "t": 2.3
+   },
+   {
+    "nome": "criando-0139",
+    "t": 2.317
+   },
+   {
+    "nome": "criando-0140",
+    "t": 2.333
+   },
+   {
+    "nome": "criando-0141",
+    "t": 2.35
+   },
+   {
+    "nome": "criando-0142",
+    "t": 2.367
+   },
+   {
+    "nome": "criando-0143",
+    "t": 2.383
+   },
+   {
+    "nome": "criando-0144",
+    "t": 2.4
+   },
+   {
+    "nome": "criando-0145",
+    "t": 2.417
+   },
+   {
+    "nome": "criando-0146",
+    "t": 2.433
+   },
+   {
+    "nome": "criando-0147",
+    "t": 2.45
+   },
+   {
+    "nome": "criando-0148",
+    "t": 2.467
+   },
+   {
+    "nome": "criando-0149",
+    "t": 2.483
+   },
+   {
+    "nome": "criando-0150",
+    "t": 2.5
+   },
+   {
+    "nome": "criando-0151",
+    "t": 2.517
+   },
+   {
+    "nome": "criando-0152",
+    "t": 2.533
+   },
+   {
+    "nome": "criando-0153",
+    "t": 2.55
+   },
+   {
+    "nome": "criando-0154",
+    "t": 2.567
+   },
+   {
+    "nome": "criando-0155",
+    "t": 2.583
+   },
+   {
+    "nome": "criando-0156",
+    "t": 2.6
+   },
+   {
+    "nome": "criando-0157",
+    "t": 2.617
+   },
+   {
+    "nome": "criando-0158",
+    "t": 2.633
+   },
+   {
+    "nome": "criando-0159",
+    "t": 2.65
+   },
+   {
+    "nome": "criando-0160",
+    "t": 2.667
+   },
+   {
+    "nome": "criando-0161",
+    "t": 2.683
+   },
+   {
+    "nome": "criando-0162",
+    "t": 2.7
+   },
+   {
+    "nome": "criando-0163",
+    "t": 2.717
+   },
+   {
+    "nome": "criando-0164",
+    "t": 2.733
+   },
+   {
+    "nome": "criando-0165",
+    "t": 2.75
+   },
+   {
+    "nome": "criando-0166",
+    "t": 2.767
+   },
+   {
+    "nome": "criando-0167",
+    "t": 2.783
+   },
+   {
+    "nome": "criando-0168",
+    "t": 2.8
+   },
+   {
+    "nome": "criando-0169",
+    "t": 2.817
+   },
+   {
+    "nome": "criando-0170",
+    "t": 2.833
+   },
+   {
+    "nome": "criando-0171",
+    "t": 2.85
+   },
+   {
+    "nome": "criando-0172",
+    "t": 2.867
+   },
+   {
+    "nome": "criando-0173",
+    "t": 2.883
+   },
+   {
+    "nome": "criando-0174",
+    "t": 2.9
+   },
+   {
+    "nome": "criando-0175",
+    "t": 2.917
+   },
+   {
+    "nome": "criando-0176",
+    "t": 2.933
+   },
+   {
+    "nome": "criando-0177",
+    "t": 2.95
+   },
+   {
+    "nome": "criando-0178",
+    "t": 2.967
+   },
+   {
+    "nome": "criando-0179",
+    "t": 2.983
+   },
+   {
+    "nome": "criando-0180",
+    "t": 3
+   },
+   {
+    "nome": "criando-0181",
+    "t": 3.017
+   },
+   {
+    "nome": "criando-0182",
+    "t": 3.033
+   },
+   {
+    "nome": "criando-0183",
+    "t": 3.05
+   },
+   {
+    "nome": "criando-0184",
+    "t": 3.067
+   },
+   {
+    "nome": "criando-0185",
+    "t": 3.083
+   },
+   {
+    "nome": "criando-0186",
+    "t": 3.1
+   },
+   {
+    "nome": "criando-0187",
+    "t": 3.117
+   },
+   {
+    "nome": "criando-0188",
+    "t": 3.133
+   },
+   {
+    "nome": "criando-0189",
+    "t": 3.15
+   },
+   {
+    "nome": "criando-0190",
+    "t": 3.167
+   },
+   {
+    "nome": "criando-0191",
+    "t": 3.183
+   },
+   {
+    "nome": "criando-0192",
+    "t": 3.2
+   },
+   {
+    "nome": "criando-0193",
+    "t": 3.217
+   },
+   {
+    "nome": "criando-0194",
+    "t": 3.233
+   },
+   {
+    "nome": "criando-0195",
+    "t": 3.25
+   },
+   {
+    "nome": "criando-0196",
+    "t": 3.267
+   },
+   {
+    "nome": "criando-0197",
+    "t": 3.283
+   },
+   {
+    "nome": "criando-0198",
+    "t": 3.3
+   },
+   {
+    "nome": "criando-0199",
+    "t": 3.317
+   },
+   {
+    "nome": "criando-0200",
+    "t": 3.333
+   },
+   {
+    "nome": "criando-0201",
+    "t": 3.35
+   },
+   {
+    "nome": "criando-0202",
+    "t": 3.367
+   },
+   {
+    "nome": "criando-0203",
+    "t": 3.383
+   },
+   {
+    "nome": "criando-0204",
+    "t": 3.4
+   },
+   {
+    "nome": "criando-0205",
+    "t": 3.417
+   },
+   {
+    "nome": "criando-0206",
+    "t": 3.433
+   },
+   {
+    "nome": "criando-0207",
+    "t": 3.45
+   },
+   {
+    "nome": "criando-0208",
+    "t": 3.467
+   },
+   {
+    "nome": "criando-0209",
+    "t": 3.483
+   },
+   {
+    "nome": "criando-0210",
+    "t": 3.5
+   },
+   {
+    "nome": "criando-0211",
+    "t": 3.517
+   },
+   {
+    "nome": "criando-0212",
+    "t": 3.533
+   },
+   {
+    "nome": "criando-0213",
+    "t": 3.55
+   },
+   {
+    "nome": "criando-0214",
+    "t": 3.567
+   },
+   {
+    "nome": "criando-0215",
+    "t": 3.583
+   },
+   {
+    "nome": "criando-0216",
+    "t": 3.6
+   },
+   {
+    "nome": "criando-0217",
+    "t": 3.617
+   },
+   {
+    "nome": "criando-0218",
+    "t": 3.633
+   },
+   {
+    "nome": "criando-0219",
+    "t": 3.65
+   },
+   {
+    "nome": "criando-0220",
+    "t": 3.667
+   },
+   {
+    "nome": "criando-0221",
+    "t": 3.683
+   },
+   {
+    "nome": "criando-0222",
+    "t": 3.7
+   },
+   {
+    "nome": "criando-0223",
+    "t": 3.717
+   },
+   {
+    "nome": "criando-0224",
+    "t": 3.733
+   },
+   {
+    "nome": "criando-0225",
+    "t": 3.75
+   },
+   {
+    "nome": "criando-0226",
+    "t": 3.767
+   },
+   {
+    "nome": "criando-0227",
+    "t": 3.783
+   },
+   {
+    "nome": "criando-0228",
+    "t": 3.8
+   },
+   {
+    "nome": "criando-0229",
+    "t": 3.816
+   },
+   {
+    "nome": "criando-0230",
+    "t": 3.833
+   },
+   {
+    "nome": "criando-0231",
+    "t": 3.85
+   },
+   {
+    "nome": "criando-0232",
+    "t": 3.866
+   },
+   {
+    "nome": "criando-0233",
+    "t": 3.883
+   },
+   {
+    "nome": "criando-0234",
+    "t": 3.9
+   },
+   {
+    "nome": "criando-0235",
+    "t": 3.916
+   },
+   {
+    "nome": "criando-0236",
+    "t": 3.933
+   },
+   {
+    "nome": "criando-0237",
+    "t": 3.95
+   },
+   {
+    "nome": "criando-0238",
+    "t": 3.966
+   },
+   {
+    "nome": "criando-0239",
+    "t": 3.983
+   },
+   {
+    "nome": "criando-0240",
+    "t": 4
+   },
+   {
+    "nome": "criando-0241",
+    "t": 4.016
+   },
+   {
+    "nome": "criando-0242",
+    "t": 4.033
+   },
+   {
+    "nome": "criando-0243",
+    "t": 4.05
+   },
+   {
+    "nome": "criando-0244",
+    "t": 4.066
+   },
+   {
+    "nome": "criando-0245",
+    "t": 4.083
+   },
+   {
+    "nome": "criando-0246",
+    "t": 4.1
+   },
+   {
+    "nome": "criando-0247",
+    "t": 4.116
+   },
+   {
+    "nome": "criando-0248",
+    "t": 4.133
+   },
+   {
+    "nome": "criando-0249",
+    "t": 4.15
+   },
+   {
+    "nome": "criando-0250",
+    "t": 4.166
+   },
+   {
+    "nome": "criando-0251",
+    "t": 4.183
+   },
+   {
+    "nome": "criando-0252",
+    "t": 4.2
+   },
+   {
+    "nome": "criando-0253",
+    "t": 4.216
+   },
+   {
+    "nome": "criando-0254",
+    "t": 4.233
+   },
+   {
+    "nome": "criando-0255",
+    "t": 4.25
+   },
+   {
+    "nome": "criando-0256",
+    "t": 4.266
+   },
+   {
+    "nome": "criando-0257",
+    "t": 4.283
+   },
+   {
+    "nome": "criando-0258",
+    "t": 4.3
+   },
+   {
+    "nome": "criando-0259",
+    "t": 4.316
+   },
+   {
+    "nome": "criando-0260",
+    "t": 4.333
+   },
+   {
+    "nome": "criando-0261",
+    "t": 4.35
+   },
+   {
+    "nome": "criando-0262",
+    "t": 4.366
+   },
+   {
+    "nome": "criando-0263",
+    "t": 4.383
+   },
+   {
+    "nome": "criando-0264",
+    "t": 4.4
+   },
+   {
+    "nome": "criando-0265",
+    "t": 4.416
+   },
+   {
+    "nome": "criando-0266",
+    "t": 4.433
+   },
+   {
+    "nome": "criando-0267",
+    "t": 4.45
+   },
+   {
+    "nome": "criando-0268",
+    "t": 4.466
+   },
+   {
+    "nome": "criando-0269",
+    "t": 4.483
+   },
+   {
+    "nome": "criando-0270",
+    "t": 4.5
+   },
+   {
+    "nome": "criando-0271",
+    "t": 4.516
+   },
+   {
+    "nome": "criando-0272",
+    "t": 4.533
+   },
+   {
+    "nome": "criando-0273",
+    "t": 4.55
+   },
+   {
+    "nome": "criando-0274",
+    "t": 4.566
+   },
+   {
+    "nome": "criando-0275",
+    "t": 4.583
+   },
+   {
+    "nome": "criando-0276",
+    "t": 4.6
+   },
+   {
+    "nome": "criando-0277",
+    "t": 4.616
+   },
+   {
+    "nome": "criando-0278",
+    "t": 4.633
+   },
+   {
+    "nome": "criando-0279",
+    "t": 4.65
+   },
+   {
+    "nome": "criando-0280",
+    "t": 4.666
+   },
+   {
+    "nome": "criando-0281",
+    "t": 4.683
+   },
+   {
+    "nome": "criando-0282",
+    "t": 4.7
+   },
+   {
+    "nome": "criando-0283",
+    "t": 4.716
+   },
+   {
+    "nome": "criando-0284",
+    "t": 4.733
+   },
+   {
+    "nome": "criando-0285",
+    "t": 4.75
+   },
+   {
+    "nome": "criando-0286",
+    "t": 4.766
+   },
+   {
+    "nome": "criando-0287",
+    "t": 4.783
+   },
+   {
+    "nome": "criando-0288",
+    "t": 4.8
+   },
+   {
+    "nome": "criando-0289",
+    "t": 4.816
+   },
+   {
+    "nome": "criando-0290",
+    "t": 4.833
+   },
+   {
+    "nome": "criando-0291",
+    "t": 4.85
+   },
+   {
+    "nome": "criando-0292",
+    "t": 4.866
+   },
+   {
+    "nome": "criando-0293",
+    "t": 4.883
+   },
+   {
+    "nome": "criando-0294",
+    "t": 4.9
+   },
+   {
+    "nome": "criando-0295",
+    "t": 4.916
+   },
+   {
+    "nome": "criando-0296",
+    "t": 4.933
+   },
+   {
+    "nome": "criando-0297",
+    "t": 4.95
+   },
+   {
+    "nome": "criando-0298",
+    "t": 4.966
+   },
+   {
+    "nome": "criando-0299",
+    "t": 4.983
+   },
+   {
+    "nome": "criando-0300",
+    "t": 5
+   },
+   {
+    "nome": "criando-0301",
+    "t": 5.016
+   },
+   {
+    "nome": "criando-0302",
+    "t": 5.033
+   },
+   {
+    "nome": "criando-0303",
+    "t": 5.05
+   },
+   {
+    "nome": "criando-0304",
+    "t": 5.066
+   },
+   {
+    "nome": "criando-0305",
+    "t": 5.083
+   },
+   {
+    "nome": "criando-0306",
+    "t": 5.1
+   },
+   {
+    "nome": "criando-0307",
+    "t": 5.116
+   },
+   {
+    "nome": "criando-0308",
+    "t": 5.133
+   },
+   {
+    "nome": "criando-0309",
+    "t": 5.15
+   },
+   {
+    "nome": "criando-0310",
+    "t": 5.166
+   },
+   {
+    "nome": "criando-0311",
+    "t": 5.183
+   },
+   {
+    "nome": "criando-0312",
+    "t": 5.2
+   },
+   {
+    "nome": "criando-0313",
+    "t": 5.216
+   },
+   {
+    "nome": "criando-0314",
+    "t": 5.233
+   },
+   {
+    "nome": "criando-0315",
+    "t": 5.25
+   },
+   {
+    "nome": "criando-0316",
+    "t": 5.266
+   },
+   {
+    "nome": "criando-0317",
+    "t": 5.283
+   },
+   {
+    "nome": "criando-0318",
+    "t": 5.3
+   },
+   {
+    "nome": "criando-0319",
+    "t": 5.316
+   },
+   {
+    "nome": "criando-0320",
+    "t": 5.333
+   },
+   {
+    "nome": "criando-0321",
+    "t": 5.35
+   },
+   {
+    "nome": "criando-0322",
+    "t": 5.366
+   },
+   {
+    "nome": "criando-0323",
+    "t": 5.383
+   },
+   {
+    "nome": "criando-0324",
+    "t": 5.4
+   },
+   {
+    "nome": "criando-0325",
+    "t": 5.416
+   },
+   {
+    "nome": "criando-0326",
+    "t": 5.433
+   },
+   {
+    "nome": "criando-0327",
+    "t": 5.45
+   },
+   {
+    "nome": "criando-0328",
+    "t": 5.466
+   },
+   {
+    "nome": "criando-0329",
+    "t": 5.483
+   },
+   {
+    "nome": "criando-0330",
+    "t": 5.5
+   },
+   {
+    "nome": "criando-0331",
+    "t": 5.516
+   },
+   {
+    "nome": "criando-0332",
+    "t": 5.533
+   },
+   {
+    "nome": "criando-0333",
+    "t": 5.55
+   },
+   {
+    "nome": "criando-0334",
+    "t": 5.566
+   },
+   {
+    "nome": "criando-0335",
+    "t": 5.583
+   },
+   {
+    "nome": "criando-0336",
+    "t": 5.6
+   },
+   {
+    "nome": "criando-0337",
+    "t": 5.616
+   },
+   {
+    "nome": "criando-0338",
+    "t": 5.633
+   },
+   {
+    "nome": "criando-0339",
+    "t": 5.65
+   },
+   {
+    "nome": "criando-0340",
+    "t": 5.666
+   },
+   {
+    "nome": "criando-0341",
+    "t": 5.683
+   },
+   {
+    "nome": "criando-0342",
+    "t": 5.7
+   },
+   {
+    "nome": "criando-0343",
+    "t": 5.716
+   },
+   {
+    "nome": "criando-0344",
+    "t": 5.733
+   },
+   {
+    "nome": "criando-0345",
+    "t": 5.75
+   },
+   {
+    "nome": "criando-0346",
+    "t": 5.766
+   },
+   {
+    "nome": "criando-0347",
+    "t": 5.783
+   },
+   {
+    "nome": "criando-0348",
+    "t": 5.8
+   },
+   {
+    "nome": "criando-0349",
+    "t": 5.816
+   },
+   {
+    "nome": "criando-0350",
+    "t": 5.833
+   },
+   {
+    "nome": "criando-0351",
+    "t": 5.85
+   },
+   {
+    "nome": "criando-0352",
+    "t": 5.866
+   },
+   {
+    "nome": "criando-0353",
+    "t": 5.883
+   },
+   {
+    "nome": "criando-0354",
+    "t": 5.9
+   },
+   {
+    "nome": "criando-0355",
+    "t": 5.916
+   },
+   {
+    "nome": "criando-0356",
+    "t": 5.933
+   },
+   {
+    "nome": "criando-0357",
+    "t": 5.95
+   },
+   {
+    "nome": "criando-0358",
+    "t": 5.966
+   },
+   {
+    "nome": "criando-0359",
+    "t": 5.983
+   },
+   {
+    "nome": "criando-0360",
+    "t": 6
+   },
+   {
+    "nome": "criando-0361",
+    "t": 6.016
+   },
+   {
+    "nome": "criando-0362",
+    "t": 6.033
+   },
+   {
+    "nome": "criando-0363",
+    "t": 6.05
+   },
+   {
+    "nome": "criando-0364",
+    "t": 6.066
+   },
+   {
+    "nome": "criando-0365",
+    "t": 6.083
+   },
+   {
+    "nome": "criando-0366",
+    "t": 6.1
+   },
+   {
+    "nome": "criando-0367",
+    "t": 6.116
+   },
+   {
+    "nome": "criando-0368",
+    "t": 6.133
+   },
+   {
+    "nome": "criando-0369",
+    "t": 6.15
+   },
+   {
+    "nome": "criando-0370",
+    "t": 6.166
+   },
+   {
+    "nome": "criando-0371",
+    "t": 6.183
+   },
+   {
+    "nome": "criando-0372",
+    "t": 6.2
+   },
+   {
+    "nome": "criando-0373",
+    "t": 6.216
+   },
+   {
+    "nome": "criando-0374",
+    "t": 6.233
+   },
+   {
+    "nome": "criando-0375",
+    "t": 6.25
+   },
+   {
+    "nome": "criando-0376",
+    "t": 6.266
+   },
+   {
+    "nome": "criando-0377",
+    "t": 6.283
+   },
+   {
+    "nome": "criando-0378",
+    "t": 6.3
+   },
+   {
+    "nome": "criando-0379",
+    "t": 6.316
+   },
+   {
+    "nome": "criando-0380",
+    "t": 6.333
+   },
+   {
+    "nome": "criando-0381",
+    "t": 6.35
+   },
+   {
+    "nome": "criando-0382",
+    "t": 6.366
+   },
+   {
+    "nome": "criando-0383",
+    "t": 6.383
+   },
+   {
+    "nome": "criando-0384",
+    "t": 6.4
+   },
+   {
+    "nome": "criando-0385",
+    "t": 6.416
+   },
+   {
+    "nome": "criando-0386",
+    "t": 6.433
+   },
+   {
+    "nome": "criando-0387",
+    "t": 6.45
+   },
+   {
+    "nome": "criando-0388",
+    "t": 6.466
+   },
+   {
+    "nome": "criando-0389",
+    "t": 6.483
+   },
+   {
+    "nome": "criando-0390",
+    "t": 6.5
+   },
+   {
+    "nome": "criando-0391",
+    "t": 6.516
+   },
+   {
+    "nome": "criando-0392",
+    "t": 6.533
+   },
+   {
+    "nome": "criando-0393",
+    "t": 6.55
+   },
+   {
+    "nome": "criando-0394",
+    "t": 6.566
+   },
+   {
+    "nome": "criando-0395",
+    "t": 6.583
+   },
+   {
+    "nome": "criando-0396",
+    "t": 6.6
+   },
+   {
+    "nome": "criando-0397",
+    "t": 6.616
+   },
+   {
+    "nome": "criando-0398",
+    "t": 6.633
+   },
+   {
+    "nome": "criando-0399",
+    "t": 6.65
+   },
+   {
+    "nome": "criando-0400",
+    "t": 6.666
+   },
+   {
+    "nome": "criando-0401",
+    "t": 6.683
+   },
+   {
+    "nome": "criando-0402",
+    "t": 6.7
+   },
+   {
+    "nome": "criando-0403",
+    "t": 6.716
+   },
+   {
+    "nome": "criando-0404",
+    "t": 6.733
+   },
+   {
+    "nome": "criando-0405",
+    "t": 6.75
+   },
+   {
+    "nome": "criando-0406",
+    "t": 6.766
+   },
+   {
+    "nome": "criando-0407",
+    "t": 6.783
+   },
+   {
+    "nome": "criando-0408",
+    "t": 6.8
+   },
+   {
+    "nome": "criando-0409",
+    "t": 6.816
+   },
+   {
+    "nome": "criando-0410",
+    "t": 6.833
+   },
+   {
+    "nome": "criando-0411",
+    "t": 6.85
+   },
+   {
+    "nome": "criando-0412",
+    "t": 6.866
+   },
+   {
+    "nome": "criando-0413",
+    "t": 6.883
+   },
+   {
+    "nome": "criando-0414",
+    "t": 6.9
+   },
+   {
+    "nome": "criando-0415",
+    "t": 6.916
+   },
+   {
+    "nome": "criando-0416",
+    "t": 6.933
+   },
+   {
+    "nome": "criando-0417",
+    "t": 6.95
+   },
+   {
+    "nome": "criando-0418",
+    "t": 6.966
+   },
+   {
+    "nome": "criando-0419",
+    "t": 6.983
+   },
+   {
+    "nome": "criando-0420",
+    "t": 7
+   },
+   {
+    "nome": "criando-0421",
+    "t": 7.016
+   },
+   {
+    "nome": "criando-0422",
+    "t": 7.033
+   },
+   {
+    "nome": "criando-0423",
+    "t": 7.05
+   },
+   {
+    "nome": "criando-0424",
+    "t": 7.066
+   },
+   {
+    "nome": "criando-0425",
+    "t": 7.083
+   },
+   {
+    "nome": "criando-0426",
+    "t": 7.1
+   },
+   {
+    "nome": "criando-0427",
+    "t": 7.116
+   },
+   {
+    "nome": "criando-0428",
+    "t": 7.133
+   },
+   {
+    "nome": "criando-0429",
+    "t": 7.15
+   },
+   {
+    "nome": "criando-0430",
+    "t": 7.166
+   },
+   {
+    "nome": "criando-0431",
+    "t": 7.183
+   },
+   {
+    "nome": "criando-0432",
+    "t": 7.2
+   },
+   {
+    "nome": "criando-0433",
+    "t": 7.216
+   },
+   {
+    "nome": "criando-0434",
+    "t": 7.233
+   },
+   {
+    "nome": "criando-0435",
+    "t": 7.25
+   },
+   {
+    "nome": "criando-0436",
+    "t": 7.266
+   },
+   {
+    "nome": "criando-0437",
+    "t": 7.283
+   },
+   {
+    "nome": "criando-0438",
+    "t": 7.3
+   },
+   {
+    "nome": "criando-0439",
+    "t": 7.316
+   },
+   {
+    "nome": "criando-0440",
+    "t": 7.333
+   },
+   {
+    "nome": "criando-0441",
+    "t": 7.35
+   },
+   {
+    "nome": "criando-0442",
+    "t": 7.366
+   },
+   {
+    "nome": "criando-0443",
+    "t": 7.383
+   },
+   {
+    "nome": "criando-0444",
+    "t": 7.4
+   },
+   {
+    "nome": "criando-0445",
+    "t": 7.416
+   },
+   {
+    "nome": "criando-0446",
+    "t": 7.433
+   },
+   {
+    "nome": "criando-0447",
+    "t": 7.45
+   },
+   {
+    "nome": "criando-0448",
+    "t": 7.466
+   },
+   {
+    "nome": "criando-0449",
+    "t": 7.483
+   },
+   {
+    "nome": "criando-0450",
+    "t": 7.5
+   },
+   {
+    "nome": "criando-0451",
+    "t": 7.516
+   },
+   {
+    "nome": "criando-0452",
+    "t": 7.533
+   },
+   {
+    "nome": "criando-0453",
+    "t": 7.55
+   },
+   {
+    "nome": "criando-0454",
+    "t": 7.566
+   },
+   {
+    "nome": "criando-0455",
+    "t": 7.583
+   },
+   {
+    "nome": "criando-0456",
+    "t": 7.6
+   },
+   {
+    "nome": "criando-0457",
+    "t": 7.616
+   },
+   {
+    "nome": "criando-0458",
+    "t": 7.633
+   },
+   {
+    "nome": "criando-0459",
+    "t": 7.65
+   },
+   {
+    "nome": "criando-0460",
+    "t": 7.666
+   },
+   {
+    "nome": "criando-0461",
+    "t": 7.683
+   },
+   {
+    "nome": "criando-0462",
+    "t": 7.7
+   },
+   {
+    "nome": "criando-0463",
+    "t": 7.716
+   },
+   {
+    "nome": "criando-0464",
+    "t": 7.733
+   },
+   {
+    "nome": "criando-0465",
+    "t": 7.75
+   },
+   {
+    "nome": "criando-0466",
+    "t": 7.766
+   },
+   {
+    "nome": "criando-0467",
+    "t": 7.783
+   },
+   {
+    "nome": "criando-0468",
+    "t": 7.8
+   },
+   {
+    "nome": "criando-0469",
+    "t": 7.816
+   },
+   {
+    "nome": "criando-0470",
+    "t": 7.833
+   },
+   {
+    "nome": "criando-0471",
+    "t": 7.85
+   },
+   {
+    "nome": "criando-0472",
+    "t": 7.866
+   },
+   {
+    "nome": "criando-0473",
+    "t": 7.883
+   },
+   {
+    "nome": "criando-0474",
+    "t": 7.9
+   },
+   {
+    "nome": "criando-0475",
+    "t": 7.916
+   },
+   {
+    "nome": "criando-0476",
+    "t": 7.933
+   },
+   {
+    "nome": "criando-0477",
+    "t": 7.95
+   },
+   {
+    "nome": "criando-0478",
+    "t": 7.966
+   },
+   {
+    "nome": "criando-0479",
+    "t": 7.983
+   },
+   {
+    "nome": "criando-0480",
+    "t": 8
+   },
+   {
+    "nome": "criando-0481",
+    "t": 8.016
+   },
+   {
+    "nome": "criando-0482",
+    "t": 8.033
+   },
+   {
+    "nome": "criando-0483",
+    "t": 8.05
+   },
+   {
+    "nome": "criando-0484",
+    "t": 8.066
+   },
+   {
+    "nome": "criando-0485",
+    "t": 8.083
+   },
+   {
+    "nome": "criando-0486",
+    "t": 8.1
+   },
+   {
+    "nome": "criando-0487",
+    "t": 8.116
+   },
+   {
+    "nome": "criando-0488",
+    "t": 8.133
+   },
+   {
+    "nome": "criando-0489",
+    "t": 8.15
+   },
+   {
+    "nome": "criando-0490",
+    "t": 8.166
+   },
+   {
+    "nome": "criando-0491",
+    "t": 8.183
+   },
+   {
+    "nome": "criando-0492",
+    "t": 8.2
+   },
+   {
+    "nome": "criando-0493",
+    "t": 8.216
+   },
+   {
+    "nome": "criando-0494",
+    "t": 8.233
+   },
+   {
+    "nome": "criando-0495",
+    "t": 8.25
+   },
+   {
+    "nome": "criando-0496",
+    "t": 8.266
+   },
+   {
+    "nome": "criando-0497",
+    "t": 8.283
+   },
+   {
+    "nome": "criando-0498",
+    "t": 8.3
+   },
+   {
+    "nome": "criando-0499",
+    "t": 8.316
+   },
+   {
+    "nome": "criando-0500",
+    "t": 8.333
+   },
+   {
+    "nome": "criando-0501",
+    "t": 8.35
+   },
+   {
+    "nome": "criando-0502",
+    "t": 8.366
+   },
+   {
+    "nome": "criando-0503",
+    "t": 8.383
+   },
+   {
+    "nome": "criando-0504",
+    "t": 8.4
+   },
+   {
+    "nome": "criando-0505",
+    "t": 8.416
+   },
+   {
+    "nome": "criando-0506",
+    "t": 8.433
+   },
+   {
+    "nome": "criando-0507",
+    "t": 8.45
+   },
+   {
+    "nome": "criando-0508",
+    "t": 8.466
+   },
+   {
+    "nome": "criando-0509",
+    "t": 8.483
+   },
+   {
+    "nome": "criando-0510",
+    "t": 8.5
+   },
+   {
+    "nome": "criando-0511",
+    "t": 8.516
+   },
+   {
+    "nome": "criando-0512",
+    "t": 8.533
+   },
+   {
+    "nome": "criando-0513",
+    "t": 8.55
+   },
+   {
+    "nome": "criando-0514",
+    "t": 8.566
+   },
+   {
+    "nome": "criando-0515",
+    "t": 8.583
+   },
+   {
+    "nome": "criando-0516",
+    "t": 8.6
+   },
+   {
+    "nome": "criando-0517",
+    "t": 8.616
+   },
+   {
+    "nome": "criando-0518",
+    "t": 8.633
+   },
+   {
+    "nome": "criando-0519",
+    "t": 8.65
+   },
+   {
+    "nome": "criando-0520",
+    "t": 8.666
+   },
+   {
+    "nome": "criando-0521",
+    "t": 8.683
+   },
+   {
+    "nome": "criando-0522",
+    "t": 8.7
+   },
+   {
+    "nome": "criando-0523",
+    "t": 8.716
+   },
+   {
+    "nome": "criando-0524",
+    "t": 8.733
+   },
+   {
+    "nome": "criando-0525",
+    "t": 8.75
+   },
+   {
+    "nome": "criando-0526",
+    "t": 8.766
+   },
+   {
+    "nome": "criando-0527",
+    "t": 8.783
+   },
+   {
+    "nome": "criando-0528",
+    "t": 8.8
+   },
+   {
+    "nome": "criando-0529",
+    "t": 8.816
+   },
+   {
+    "nome": "criando-0530",
+    "t": 8.833
+   },
+   {
+    "nome": "criando-0531",
+    "t": 8.85
+   },
+   {
+    "nome": "criando-0532",
+    "t": 8.866
+   },
+   {
+    "nome": "criando-0533",
+    "t": 8.883
+   },
+   {
+    "nome": "criando-0534",
+    "t": 8.9
+   },
+   {
+    "nome": "criando-0535",
+    "t": 8.916
+   },
+   {
+    "nome": "criando-0536",
+    "t": 8.933
+   },
+   {
+    "nome": "criando-0537",
+    "t": 8.95
+   },
+   {
+    "nome": "criando-0538",
+    "t": 8.966
+   },
+   {
+    "nome": "criando-0539",
+    "t": 8.983
+   },
+   {
+    "nome": "criando-0540",
+    "t": 9
+   },
+   {
+    "nome": "criando-0541",
+    "t": 9.016
+   },
+   {
+    "nome": "criando-0542",
+    "t": 9.033
+   },
+   {
+    "nome": "criando-0543",
+    "t": 9.05
+   },
+   {
+    "nome": "criando-0544",
+    "t": 9.066
+   },
+   {
+    "nome": "criando-0545",
+    "t": 9.083
+   },
+   {
+    "nome": "criando-0546",
+    "t": 9.1
+   },
+   {
+    "nome": "criando-0547",
+    "t": 9.116
+   },
+   {
+    "nome": "criando-0548",
+    "t": 9.15
+   }
+  ],
+  "montar": [
+   {
+    "nome": "montar-0000",
+    "t": 0
+   },
+   {
+    "nome": "montar-0001",
+    "t": 0.026
+   },
+   {
+    "nome": "montar-0002",
+    "t": 0.043
+   },
+   {
+    "nome": "montar-0003",
+    "t": 0.06
+   },
+   {
+    "nome": "montar-0004",
+    "t": 0.076
+   },
+   {
+    "nome": "montar-0005",
+    "t": 0.093
+   },
+   {
+    "nome": "montar-0006",
+    "t": 0.11
+   },
+   {
+    "nome": "montar-0007",
+    "t": 0.126
+   },
+   {
+    "nome": "montar-0008",
+    "t": 0.143
+   },
+   {
+    "nome": "montar-0009",
+    "t": 0.16
+   },
+   {
+    "nome": "montar-0010",
+    "t": 0.176
+   },
+   {
+    "nome": "montar-0011",
+    "t": 0.193
+   },
+   {
+    "nome": "montar-0012",
+    "t": 0.21
+   },
+   {
+    "nome": "montar-0013",
+    "t": 0.226
+   },
+   {
+    "nome": "montar-0014",
+    "t": 0.243
+   },
+   {
+    "nome": "montar-0015",
+    "t": 0.26
+   },
+   {
+    "nome": "montar-0016",
+    "t": 0.276
+   },
+   {
+    "nome": "montar-0017",
+    "t": 0.293
+   },
+   {
+    "nome": "montar-0018",
+    "t": 0.31
+   },
+   {
+    "nome": "montar-0019",
+    "t": 0.326
+   },
+   {
+    "nome": "montar-0020",
+    "t": 0.343
+   },
+   {
+    "nome": "montar-0021",
+    "t": 0.36
+   },
+   {
+    "nome": "montar-0022",
+    "t": 0.376
+   },
+   {
+    "nome": "montar-0023",
+    "t": 0.393
+   },
+   {
+    "nome": "montar-0024",
+    "t": 0.41
+   },
+   {
+    "nome": "montar-0025",
+    "t": 0.426
+   },
+   {
+    "nome": "montar-0026",
+    "t": 0.443
+   },
+   {
+    "nome": "montar-0027",
+    "t": 0.46
+   },
+   {
+    "nome": "montar-0028",
+    "t": 0.476
+   },
+   {
+    "nome": "montar-0029",
+    "t": 0.493
+   },
+   {
+    "nome": "montar-0030",
+    "t": 0.51
+   },
+   {
+    "nome": "montar-0031",
+    "t": 0.526
+   },
+   {
+    "nome": "montar-0032",
+    "t": 0.543
+   },
+   {
+    "nome": "montar-0033",
+    "t": 0.56
+   },
+   {
+    "nome": "montar-0034",
+    "t": 0.576
+   },
+   {
+    "nome": "montar-0035",
+    "t": 0.593
+   },
+   {
+    "nome": "montar-0036",
+    "t": 0.61
+   },
+   {
+    "nome": "montar-0037",
+    "t": 0.626
+   },
+   {
+    "nome": "montar-0038",
+    "t": 0.643
+   },
+   {
+    "nome": "montar-0039",
+    "t": 0.66
+   },
+   {
+    "nome": "montar-0040",
+    "t": 0.676
+   },
+   {
+    "nome": "montar-0041",
+    "t": 0.693
+   },
+   {
+    "nome": "montar-0042",
+    "t": 0.71
+   },
+   {
+    "nome": "montar-0043",
+    "t": 0.726
+   },
+   {
+    "nome": "montar-0044",
+    "t": 0.743
+   },
+   {
+    "nome": "montar-0045",
+    "t": 0.76
+   },
+   {
+    "nome": "montar-0046",
+    "t": 0.776
+   },
+   {
+    "nome": "montar-0047",
+    "t": 0.793
+   },
+   {
+    "nome": "montar-0048",
+    "t": 0.81
+   },
+   {
+    "nome": "montar-0049",
+    "t": 0.826
+   },
+   {
+    "nome": "montar-0050",
+    "t": 0.843
+   },
+   {
+    "nome": "montar-0051",
+    "t": 0.86
+   },
+   {
+    "nome": "montar-0052",
+    "t": 0.876
+   },
+   {
+    "nome": "montar-0053",
+    "t": 0.893
+   },
+   {
+    "nome": "montar-0054",
+    "t": 0.91
+   },
+   {
+    "nome": "montar-0055",
+    "t": 0.926
+   },
+   {
+    "nome": "montar-0056",
+    "t": 0.943
+   },
+   {
+    "nome": "montar-0057",
+    "t": 0.96
+   },
+   {
+    "nome": "montar-0058",
+    "t": 0.976
+   },
+   {
+    "nome": "montar-0059",
+    "t": 0.993
+   },
+   {
+    "nome": "montar-0060",
+    "t": 1.01
+   },
+   {
+    "nome": "montar-0061",
+    "t": 1.026
+   },
+   {
+    "nome": "montar-0062",
+    "t": 1.043
+   },
+   {
+    "nome": "montar-0063",
+    "t": 1.06
+   },
+   {
+    "nome": "montar-0064",
+    "t": 1.076
+   },
+   {
+    "nome": "montar-0065",
+    "t": 1.093
+   },
+   {
+    "nome": "montar-0066",
+    "t": 1.11
+   },
+   {
+    "nome": "montar-0067",
+    "t": 1.126
+   },
+   {
+    "nome": "montar-0068",
+    "t": 1.143
+   },
+   {
+    "nome": "montar-0069",
+    "t": 1.16
+   },
+   {
+    "nome": "montar-0070",
+    "t": 1.176
+   },
+   {
+    "nome": "montar-0071",
+    "t": 1.193
+   },
+   {
+    "nome": "montar-0072",
+    "t": 1.21
+   },
+   {
+    "nome": "montar-0073",
+    "t": 1.226
+   },
+   {
+    "nome": "montar-0074",
+    "t": 1.662
+   },
+   {
+    "nome": "montar-0075",
+    "t": 1.726
+   },
+   {
+    "nome": "montar-0076",
+    "t": 1.743
+   },
+   {
+    "nome": "montar-0077",
+    "t": 1.76
+   },
+   {
+    "nome": "montar-0078",
+    "t": 1.776
+   },
+   {
+    "nome": "montar-0079",
+    "t": 1.793
+   },
+   {
+    "nome": "montar-0080",
+    "t": 1.81
+   },
+   {
+    "nome": "montar-0081",
+    "t": 1.826
+   },
+   {
+    "nome": "montar-0082",
+    "t": 1.843
+   }
+  ]
+ },
+ "alturaPronta": 2369
+}
